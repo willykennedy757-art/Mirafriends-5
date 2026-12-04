@@ -1,0 +1,27 @@
+{
+  "id": "/miradm-admin/",
+  "name": "MiraDM — Mensagens e Administração",
+  "short_name": "MiraDM",
+  "description": "Mensagens privadas, chamadas e administração da comunidade MiraFriends.",
+  "lang": "pt-BR",
+  "start_url": "./MiraDM__admin__index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#101323",
+  "theme_color": "#101323",
+  "icons": [
+    {
+      "src": "MiraDM__assets__pwa-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "MiraDM__assets__pwa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

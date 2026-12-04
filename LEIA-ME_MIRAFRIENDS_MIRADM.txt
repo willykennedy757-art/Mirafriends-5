@@ -1,0 +1,14 @@
+MiraFriends Revolution Web 4.6.1 + MiraDM integrado.
+
+Projeto estático único: todos os arquivos ficam na raiz do ZIP. A API continua em https://mirafriends-big-update.onrender.com.
+
+Correções desta versão:
+- Timeouts nas requisições do MiraFriends e do MiraDM, para evitar botões presos indefinidamente.
+- Carregamento independente das seções administrativas, para que uma rota com erro não paralise todo o painel.
+- Proteção contra cliques duplicados em ações do MiraDM.
+- Pesquisas de usuários/etiquetas sem resultados antigos sobrescrevendo a busca atual.
+- Banner do perfil renderizado sem cortar a imagem/vídeo e com prévia antes de salvar.
+
+Publique o ZIP inteiro no mesmo Static Site. Publish Directory: . | Build Command: vazio.
+
+Os testes locais não substituem a homologação de autenticação, permissões, CORS e banco de dados no servidor real.

@@ -1,0 +1,14 @@
+MIRAFRIENDS WEB 5.3.1 — FRONTEND ESTÁTICO
+
+Este pacote contém o frontend web do MiraFriends e o MiraDM integrado. O MiraServer é um pacote separado e permanece como API central no Web Service existente.
+
+PREPARAR O FRONTEND:
+1. Extraia as três partes do MiraFriends Web 5.3.1 na mesma pasta.
+2. Mescle os arquivos; não crie diretórios adicionais para cada parte.
+3. Confirme que index.html, app.js, app.css e sw.js estão diretamente na raiz.
+4. Publique essa pasta como site estático, com Publish Directory: .
+5. Não substitua nem misture este frontend com o serviço Web Service da API MiraServer.
+
+O frontend permanece configurado para a URL da API central já existente. Se a origem pública do site tiver mudado, confira a configuração CORS do MiraServer antes da publicação.
+
+Todos os nomes assets__... e MiraDM__... são intencionais: os arquivos de imagens e do MiraDM ficam no mesmo nível da raiz para compatibilidade com hosts que não aceitam subpastas no pacote de upload.

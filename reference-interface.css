@@ -1,0 +1,608 @@
+/* MiraFriends 5.0.3 — revisão das interfaces a partir das referências do projeto.
+   A camada trata de hierarquia e disposição. Cores, wallpaper, símbolo e decorações
+   continuam sendo fornecidos pelo Miraculous ativo e por miraculous-themes.css. */
+
+#app-shell {
+  --mf-ref-surface: rgba(29, 22, 43, .92);
+  --mf-ref-surface-raised: rgba(37, 29, 54, .94);
+  --mf-ref-surface-soft: rgba(46, 36, 64, .82);
+  --mf-ref-line: rgba(226, 211, 250, .14);
+  --mf-ref-ink: #f8f4ff;
+  --mf-ref-muted: #b9aecb;
+  --mf-ref-shadow: 0 14px 34px rgba(0, 0, 0, .2);
+  --mf-ref-radius: 18px;
+  color: var(--mf-ref-ink);
+  /* Mantém o wallpaper ativo; apenas substitui os halos ciano fixos por halos do tema. */
+  background-image:
+    linear-gradient(180deg, rgba(12, 11, 23, .54), rgba(12, 14, 26, .78)),
+    var(--mf-current-wallpaper, none),
+    radial-gradient(ellipse at 12% 4%, var(--mf-accent-glow, rgba(128, 64, 224, .2)), transparent 42%),
+    radial-gradient(ellipse at 88% 34%, var(--mf-accent-soft, rgba(128, 64, 224, .16)), transparent 38%);
+  background-size: cover, cover, auto, auto;
+  background-position: center, center 24%, center, center;
+  background-attachment: fixed;
+}
+
+html[data-theme="light"] #app-shell {
+  --mf-ref-surface: rgba(255, 255, 255, .94);
+  --mf-ref-surface-raised: rgba(250, 247, 253, .96);
+  --mf-ref-surface-soft: rgba(244, 239, 250, .92);
+  --mf-ref-line: rgba(57, 42, 76, .14);
+  --mf-ref-ink: #30283a;
+  --mf-ref-muted: #776c85;
+  --mf-ref-shadow: 0 10px 28px rgba(45, 31, 62, .09);
+  background-image:
+    linear-gradient(180deg, rgba(249, 246, 253, .82), rgba(249, 246, 253, .91)),
+    var(--mf-current-wallpaper, none),
+    radial-gradient(ellipse at 12% 4%, var(--mf-accent-glow, rgba(128, 64, 224, .12)), transparent 42%),
+    radial-gradient(ellipse at 88% 34%, var(--mf-accent-soft, rgba(128, 64, 224, .1)), transparent 38%);
+}
+
+#app-shell .topbar {
+  min-height: 68px;
+  height: auto;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  background-color: rgba(19, 14, 30, .94);
+  border-bottom: 1px solid var(--mf-ref-line);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, .16);
+}
+html[data-theme="light"] #app-shell .topbar {
+  background-color: rgba(255, 255, 255, .95);
+  border-bottom-color: var(--mf-ref-line);
+}
+#app-shell .brand-symbol {
+  border-color: var(--mf-border-strong, var(--mf-ref-line));
+  background-color: var(--mf-accent-soft, rgba(128, 64, 224, .16));
+}
+#app-shell .icon-button,
+#app-shell .top-search,
+#app-shell .online-badge {
+  border-color: var(--mf-ref-line);
+}
+#app-shell .icon-button { background-color: var(--mf-ref-surface-soft); }
+#app-shell .top-search { background-color: var(--mf-ref-surface); }
+#app-shell .top-search input { background: transparent; }
+#app-shell .app-layout {
+  width: min(1420px, calc(100% - 44px));
+  grid-template-columns: minmax(205px, 230px) minmax(0, 1fr) minmax(190px, 220px);
+  gap: 20px;
+  margin-top: 20px;
+}
+#app-shell .content-area { min-width: 0; }
+#app-shell .page-intro { margin: 4px 0 18px; }
+#app-shell .page-intro h1 { letter-spacing: -.04em; }
+#app-shell .page-intro p { max-width: 66ch; line-height: 1.55; }
+#app-shell .sidebar-user-card,
+#app-shell .sigil-cabinet,
+#app-shell .sidebar-note,
+#app-shell .server-card,
+#app-shell .right-quote,
+#app-shell .side-card,
+#app-shell .profile-hero-card,
+#app-shell .profile-edit-card,
+#app-shell .conversation-panel,
+#app-shell .chat-panel,
+#app-shell .person-card,
+#app-shell .holder-card,
+#app-shell .curiosity-card,
+#app-shell .curiosity-status-card,
+#app-shell .game-arena,
+#app-shell .leaderboard-card,
+#app-shell .online-games-card,
+#app-shell .online-room-browser,
+#app-shell .online-create-panel,
+#app-shell .follow-requests-section,
+#app-shell .notifications-list .notification-item,
+#app-shell .holders-directory {
+  border-color: var(--mf-ref-line);
+  border-radius: var(--mf-ref-radius);
+  box-shadow: var(--mf-ref-shadow);
+  color: var(--mf-ref-ink);
+}
+#app-shell .sidebar-user-card,
+#app-shell .sigil-cabinet,
+#app-shell .sidebar-note,
+#app-shell .server-card,
+#app-shell .right-quote,
+#app-shell .side-card,
+#app-shell .profile-hero-card,
+#app-shell .profile-edit-card,
+#app-shell .conversation-panel,
+#app-shell .chat-panel,
+#app-shell .person-card,
+#app-shell .holder-card,
+#app-shell .curiosity-card,
+#app-shell .curiosity-status-card,
+#app-shell .game-arena,
+#app-shell .leaderboard-card,
+#app-shell .online-games-card,
+#app-shell .online-room-browser,
+#app-shell .online-create-panel,
+#app-shell .follow-requests-section,
+#app-shell .notifications-list .notification-item,
+#app-shell .holders-directory {
+  background-color: var(--mf-ref-surface);
+}
+#app-shell .sidebar-user-card strong,
+#app-shell .section-title-row h2,
+#app-shell .page-intro h1,
+#app-shell .profile-heading h2,
+#app-shell .chat-head strong,
+#app-shell .conversation-item strong,
+#app-shell .person-card h3 {
+  color: var(--mf-ref-ink);
+}
+#app-shell .sidebar-user-card small,
+#app-shell .muted-copy,
+#app-shell .page-intro p,
+#app-shell .profile-heading p,
+#app-shell .conversation-meta small,
+#app-shell .person-card p,
+#app-shell .person-card small {
+  color: var(--mf-ref-muted);
+}
+#app-shell .nav-link.active {
+  color: var(--mf-ref-ink);
+  background: var(--mf-accent-soft);
+  box-shadow: inset 3px 0 var(--mf-accent), inset 0 0 0 1px var(--mf-border-strong);
+}
+#app-shell .nav-icon,
+#app-shell .section-kicker,
+#app-shell .profile-miraculous-row strong {
+  color: var(--mf-accent);
+}
+#app-shell .nav-link.active::before { background: var(--mf-accent); box-shadow: 0 0 12px var(--mf-accent-glow); }
+#app-shell .button-primary {
+  border: 1px solid var(--mf-border-strong, transparent);
+  background: linear-gradient(110deg, var(--mf-accent-deep, #42216f), var(--mf-accent, #8040e0));
+  color: #fff;
+  box-shadow: 0 8px 20px var(--mf-accent-glow, rgba(128, 64, 224, .2));
+}
+#app-shell .post-action {
+  border: 1px solid var(--mf-border-strong);
+  background: var(--mf-accent-soft);
+  color: var(--mf-ref-muted);
+}
+#app-shell .post-action[aria-pressed="true"],
+#app-shell .post-action.active {
+  background: var(--mf-accent);
+  color: #fff;
+}
+#app-shell .soft-button,
+#app-shell .secondary,
+#app-shell .post-action {
+  border-color: var(--mf-ref-line);
+}
+#app-shell .soft-button:hover,
+#app-shell .secondary:hover,
+#app-shell .post-action:hover {
+  border-color: var(--mf-border-strong);
+  background-color: var(--mf-accent-soft);
+}
+#app-shell .field input,
+#app-shell .field textarea,
+#app-shell .field select,
+#app-shell .profile-form input,
+#app-shell .profile-form textarea,
+#app-shell .event-form input,
+#app-shell .event-form textarea,
+#app-shell .event-form select,
+#app-shell .media-publish-form input,
+#app-shell .media-publish-form textarea,
+#app-shell .media-publish-form select,
+#app-shell .chat-form input {
+  border-color: var(--mf-ref-line);
+  background-color: rgba(12, 9, 20, .34);
+}
+html[data-theme="light"] #app-shell .field input,
+html[data-theme="light"] #app-shell .field textarea,
+html[data-theme="light"] #app-shell .field select,
+html[data-theme="light"] #app-shell .profile-form input,
+html[data-theme="light"] #app-shell .profile-form textarea,
+html[data-theme="light"] #app-shell .event-form input,
+html[data-theme="light"] #app-shell .event-form textarea,
+html[data-theme="light"] #app-shell .event-form select,
+html[data-theme="light"] #app-shell .media-publish-form input,
+html[data-theme="light"] #app-shell .media-publish-form textarea,
+html[data-theme="light"] #app-shell .media-publish-form select,
+html[data-theme="light"] #app-shell .chat-form input {
+  background-color: #fff;
+}
+#app-shell .field input:focus,
+#app-shell .field textarea:focus,
+#app-shell .field select:focus,
+#app-shell .chat-form input:focus {
+  border-color: var(--mf-accent);
+  box-shadow: 0 0 0 3px var(--mf-accent-soft);
+}
+
+/* Perfil: cartão de apresentação e edição explicitamente acionada pelo botão. */
+#app-shell .profile-hero-card { border-color: var(--mf-border-strong); }
+#app-shell .profile-cover-art:not(.has-banner-media) {
+  background-image:
+    linear-gradient(112deg, rgba(25, 15, 40, .62), rgba(25, 15, 40, .2)),
+    var(--mf-current-wallpaper, none);
+  background-position: center, center 38%;
+  background-size: cover, cover;
+}
+#app-shell .profile-cover-art:not(.has-banner-media)::after {
+  content: "";
+  position: absolute;
+  inset: 8px 20px 0 auto;
+  width: 108px;
+  opacity: .22;
+  background: var(--mf-current-symbol, none) center / contain no-repeat;
+  pointer-events: none;
+}
+#app-shell .profile-hero-content {
+  align-items: flex-end;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+#app-shell .profile-avatar.avatar-profile {
+  flex: 0 0 92px;
+  width: 92px;
+  height: 92px;
+  margin-top: -40px;
+  border: 3px solid var(--mf-accent);
+  box-shadow: 0 0 0 5px var(--mf-accent-soft), 0 10px 24px rgba(0, 0, 0, .22);
+}
+#app-shell .profile-heading { flex: 1 1 220px; padding-top: 14px; }
+#app-shell .profile-heading h2 { font-size: clamp(1.15rem, 2.5vw, 1.65rem); }
+#app-shell .profile-edit-trigger {
+  flex: 0 0 auto;
+  min-height: 40px;
+  margin: 14px 0 8px auto;
+  padding: 10px 15px;
+  gap: 8px;
+}
+#app-shell .profile-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding: 15px 20px 17px;
+  margin-top: 10px;
+  border-top: 1px solid var(--mf-ref-line);
+}
+#app-shell .profile-stats > div {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  padding: 4px;
+}
+#app-shell .profile-stats strong { color: var(--mf-accent); font-size: 1.15rem; }
+#app-shell .profile-stats span { color: var(--mf-ref-muted); font-size: .7rem; }
+#app-shell .profile-editor-panel[hidden] { display: none !important; }
+#app-shell .profile-editor-panel { padding: 19px; scroll-margin-top: 90px; }
+#app-shell .profile-editor-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+#app-shell .profile-editor-heading h2 { margin: 4px 0 0; color: var(--mf-ref-ink); }
+#app-shell .profile-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+#app-shell .profile-form .field:nth-child(2) { grid-column: 1 / -1; }
+#app-shell .profile-form > .button-primary,
+#app-shell .profile-form > .form-error { grid-column: 1 / -1; }
+#app-shell .profile-backup-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--mf-ref-line);
+}
+#app-shell .profile-backup-actions h3,
+#app-shell .profile-backup-actions p { flex-basis: 100%; margin: 0; }
+#app-shell .profile-backup-actions p { color: var(--mf-ref-muted); font-size: .78rem; line-height: 1.55; }
+
+/* Pessoas e contatos: linhas legíveis, como nas telas de contatos das referências. */
+#app-shell .people-grid { align-items: stretch; }
+#app-shell .person-card {
+  padding: 14px;
+  border-color: var(--mf-ref-line);
+  background-color: var(--mf-ref-surface);
+}
+#app-shell .person-card-top { align-items: center; gap: 12px; }
+#app-shell .person-card-top .post-avatar,
+#app-shell .conversation-item .post-avatar {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  border: 2px solid var(--mf-border-strong);
+  border-radius: 50%;
+}
+#app-shell .person-card-actions { display: flex; flex-wrap: wrap; gap: 7px; }
+#app-shell .person-card-actions button { min-height: 36px; }
+
+/* Caixa de entrada e conversa: no celular a lista e o chat ocupam telas separadas. */
+#app-shell .messages-layout {
+  display: grid;
+  grid-template-columns: minmax(255px, .38fr) minmax(0, .62fr);
+  align-items: stretch;
+  gap: 14px;
+  min-height: 610px;
+}
+#app-shell .conversation-panel {
+  align-self: stretch;
+  min-width: 0;
+  max-height: min(74vh, 760px);
+  overflow: auto;
+  background-color: var(--mf-ref-surface);
+}
+#app-shell .conversation-panel-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 14px 15px;
+  border-bottom: 1px solid var(--mf-ref-line);
+  background-color: var(--mf-ref-surface);
+}
+#app-shell .conversation-panel-head h2 { margin: 4px 0 0; color: var(--mf-ref-ink); font-size: 1rem; }
+#app-shell .conversation-list { display: grid; gap: 0; }
+#app-shell .conversation-item {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 11px;
+  padding: 12px 13px;
+  border: 0;
+  border-bottom: 1px solid var(--mf-ref-line);
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--mf-ref-ink);
+  text-align: left;
+  box-shadow: none;
+  transition: background-color .16s ease;
+}
+#app-shell .conversation-item:hover,
+#app-shell .conversation-item.active {
+  background-color: var(--mf-accent-soft);
+}
+#app-shell .conversation-meta { flex: 1 1 auto; min-width: 0; gap: 4px; }
+#app-shell .conversation-meta strong,
+#app-shell .conversation-meta small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#app-shell .chat-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 610px;
+  max-height: min(74vh, 760px);
+  overflow: hidden;
+  background-color: var(--mf-ref-surface);
+}
+#app-shell .chat-empty {
+  display: flex;
+  flex: 1;
+  min-height: 360px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+}
+#app-shell .chat-head {
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  min-width: 0;
+  padding: 13px 15px;
+  border-bottom: 1px solid var(--mf-ref-line);
+  background-color: var(--mf-ref-surface-raised);
+}
+#app-shell .chat-head > div:not(.post-avatar) { flex: 1 1 auto; min-width: 0; }
+#app-shell .chat-head strong,
+#app-shell .chat-head small { display: block; overflow-wrap: anywhere; }
+#app-shell .chat-head small { margin-top: 3px; color: var(--mf-ref-muted); }
+#app-shell .chat-back-button {
+  display: none;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border: 1px solid var(--mf-ref-line);
+  border-radius: 11px;
+  background-color: var(--mf-ref-surface-soft);
+  color: var(--mf-ref-ink);
+  font-size: 1.6rem;
+  line-height: 1;
+}
+#app-shell .chat-messages {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: none;
+  gap: 10px;
+  padding: 18px;
+  overflow: auto;
+  background-color: rgba(14, 10, 22, .17);
+}
+#app-shell .chat-message {
+  max-width: min(82%, 560px);
+  padding: 10px 13px;
+  border: 1px solid var(--mf-ref-line);
+  border-radius: 15px 15px 15px 5px;
+  background-color: var(--mf-ref-surface-raised);
+  color: var(--mf-ref-ink);
+  box-shadow: 0 5px 14px rgba(0, 0, 0, .08);
+}
+#app-shell .chat-message.mine {
+  align-self: flex-end;
+  border-color: var(--mf-border-strong);
+  border-radius: 15px 15px 5px 15px;
+  background-color: var(--mf-accent-soft);
+  color: var(--mf-ref-ink);
+}
+#app-shell .chat-message time { color: var(--mf-ref-muted); }
+#app-shell .chat-form {
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid var(--mf-ref-line);
+  background-color: var(--mf-ref-surface-raised);
+}
+#app-shell .chat-form input { flex: 1; min-width: 0; min-height: 42px; }
+#app-shell .chat-form button { min-height: 42px; border-radius: 11px; }
+
+/* Chamadas: o fundo e o anel acompanham o Miraculous atual; os controles de aceitar/encerrar
+   mantêm suas cores funcionais para não confundir ações importantes. */
+body[data-miraculous] #miraculous-call-overlay {
+  background:
+    linear-gradient(140deg, rgba(12, 8, 20, .82), rgba(12, 8, 20, .93)),
+    var(--mf-current-wallpaper, none) center / cover fixed;
+}
+body[data-miraculous] .miraculous-call-card {
+  border-color: var(--mf-border-strong);
+  background-image:
+    radial-gradient(circle at 50% 0, var(--mf-accent-glow), transparent 48%),
+    linear-gradient(150deg, var(--mf-accent-deep), rgba(18, 14, 28, .97));
+  box-shadow: 0 26px 90px rgba(0, 0, 0, .5), 0 0 35px var(--mf-accent-glow);
+}
+body[data-miraculous] .call-orbit {
+  border-color: var(--mf-border-strong);
+  color: var(--mf-accent);
+}
+body[data-miraculous] .call-orbit i { border-color: var(--mf-accent-glow); }
+body[data-miraculous] .magic-call-person {
+  background-color: var(--mf-accent-soft);
+  color: #eee8fb;
+}
+body[data-miraculous] .miraculous-call-card > p { color: rgba(245, 239, 255, .76); }
+
+/* Os formulários de Story, vídeo e evento têm estruturas diferentes. */
+#app-shell .story-compose-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, .72fr);
+  align-items: start;
+  gap: 16px;
+}
+#app-shell .story-compose-card .story-upload-preview { min-width: 0; margin-top: 0; }
+#app-shell .video-compose-card,
+#app-shell .event-compose-card {
+  display: block;
+  width: 100%;
+}
+#app-shell .video-compose-card .media-publish-form,
+#app-shell .event-compose-card .event-form {
+  display: grid;
+  width: 100%;
+  max-width: 760px;
+  gap: 13px;
+}
+#app-shell .event-compose-card .section-title-row { margin-top: 0; }
+#app-shell .event-compose-card .media-form-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#app-shell .story-compose-card,
+#app-shell .video-compose-card,
+#app-shell .event-compose-card {
+  border-color: var(--mf-ref-line);
+}
+
+/* Barra inferior continua com os sete atalhos já existentes no produto. */
+#app-shell .mobile-nav {
+  border-color: var(--mf-border-strong);
+  background-color: rgba(22, 16, 34, .96);
+}
+#app-shell .mobile-nav::before {
+  background: linear-gradient(90deg, var(--mf-accent-soft), transparent 48%, var(--mf-accent-soft));
+}
+#app-shell .mobile-nav > * { position: relative; z-index: 1; }
+html[data-theme="light"] #app-shell .mobile-nav { background-color: rgba(255, 255, 255, .97); }
+
+@media (max-width: 1120px) {
+  #app-shell .app-layout {
+    width: min(100% - 30px, 1020px);
+    grid-template-columns: 205px minmax(0, 1fr);
+    gap: 17px;
+  }
+  #app-shell .sidebar-right { display: none; }
+}
+
+@media (max-width: 780px) {
+  #app-shell .app-layout {
+    display: block;
+    width: calc(100% - 22px);
+    margin-top: 12px;
+  }
+  #app-shell .sidebar-left { display: none; }
+  #app-shell .content-area { padding-bottom: calc(104px + env(safe-area-inset-bottom)); }
+  #app-shell .page-intro { margin: 6px 2px 15px; }
+  #app-shell .people-grid { grid-template-columns: minmax(0, 1fr); }
+  #app-shell .person-card { padding: 12px; }
+  #app-shell .person-card-actions button { flex: 1 1 118px; }
+  #app-shell .messages-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    gap: 0;
+  }
+  #app-shell .conversation-panel {
+    display: block;
+    width: 100%;
+    max-height: none;
+    min-height: 48vh;
+    overflow: hidden;
+  }
+  #app-shell .conversation-list { max-height: calc(72dvh - 66px); overflow: auto; }
+  #app-shell .chat-panel {
+    display: none;
+    width: 100%;
+    min-height: min(68dvh, 690px);
+    max-height: none;
+  }
+  #app-shell .messages-layout.conversation-open .conversation-panel { display: none; }
+  #app-shell .messages-layout.conversation-open .chat-panel { display: flex; }
+  #app-shell .chat-back-button { display: grid; }
+  #app-shell .chat-head { gap: 8px; padding: 10px; }
+  #app-shell .chat-head .post-avatar { width: 40px; height: 40px; flex: 0 0 40px; }
+  #app-shell .chat-head .kwami-pair-trigger { max-width: 100%; padding: 7px 9px; font-size: .68rem; }
+  #app-shell .chat-messages { min-height: 42vh; padding: 13px 11px; }
+  #app-shell .chat-message { max-width: 88%; }
+  #app-shell .chat-form { padding: 9px; }
+  #app-shell .story-compose-card { grid-template-columns: minmax(0, 1fr); }
+  #app-shell .story-compose-card .story-upload-preview { min-height: 110px; }
+  #app-shell .video-compose-card,
+  #app-shell .event-compose-card { display: block; }
+  #app-shell .event-compose-card .media-form-options { grid-template-columns: minmax(0, 1fr); }
+  #app-shell .profile-hero-content { gap: 9px; padding: 0 13px; }
+  #app-shell .profile-avatar.avatar-profile { width: 76px; height: 76px; flex-basis: 76px; margin-top: -30px; }
+  #app-shell .profile-heading { flex-basis: calc(100% - 90px); padding-top: 9px; }
+  #app-shell .profile-edit-trigger { margin: 8px 0 7px auto; }
+  #app-shell .profile-stats { padding: 11px 8px 13px; }
+  #app-shell .profile-editor-panel { padding: 14px; }
+  #app-shell .profile-form { grid-template-columns: minmax(0, 1fr); }
+  #app-shell .profile-form .field:nth-child(2),
+  #app-shell .profile-form > .button-primary,
+  #app-shell .profile-form > .form-error { grid-column: auto; }
+  #app-shell .profile-backup-actions { align-items: stretch; }
+  #app-shell .profile-backup-actions button { flex: 1 1 130px; }
+  #app-shell .topbar { gap: 9px; padding-left: 12px; padding-right: 12px; }
+  #app-shell .brand-lockup small { display: none; }
+  #app-shell .top-search { width: min(36vw, 210px); min-width: 90px; }
+  #app-shell .online-badge { display: none; }
+}
+
+@media (max-width: 420px) {
+  #app-shell .app-layout { width: calc(100% - 16px); }
+  #app-shell .topbar { min-height: 58px; }
+  #app-shell .brand-symbol { width: 35px; height: 35px; }
+  #app-shell .brand-lockup strong { font-size: .95rem; }
+  #app-shell .top-search { width: 30vw; min-width: 76px; padding: 0 8px; }
+  #app-shell .top-search kbd { display: none; }
+  #app-shell .topbar-actions { gap: 6px; }
+  #app-shell .icon-button { width: 34px; height: 34px; }
+  #app-shell .chat-head .kwami-pair-trigger { width: 100%; margin-left: 46px; }
+  #app-shell .profile-edit-trigger { width: 100%; margin: 9px 0 8px; }
+  #app-shell .profile-stats span { font-size: .64rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #app-shell .view-enter { animation: none; }
+}

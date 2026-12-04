@@ -1,0 +1,16 @@
+MIRAFRIENDS WEB 5.3.1 — ZIP EM TRÊS PARTES
+
+IMPORTANTE: as três partes formam UM ÚNICO SITE. Cada ZIP contém no máximo 100 arquivos e todos os arquivos ficam diretamente na raiz do ZIP.
+
+1. Extraia a PARTE 1 diretamente na pasta raiz do site/repositório.
+2. Extraia a PARTE 2 na EXATA MESMA pasta, mesclando os arquivos.
+3. Extraia a PARTE 3 na EXATA MESMA pasta, mesclando os arquivos.
+4. Não crie subpastas chamadas Parte 1, Parte 2, Parte 3 ou MiraFriends.
+5. Depois de juntar, confirme que index.html, app.js, app.css, sw.js e MiraDM__admin__index.html estão diretamente na raiz.
+6. Publique essa pasta raiz como site estático (Publish Directory: .; sem Build Command, salvo exigência do host).
+
+Não envie as partes ZIP como se fossem três sites separados. Não publique apenas uma parte. As três partes juntas compõem o pacote inteiro.
+
+O MiraServer é separado, permanece na raiz do ZIP próprio e deve continuar no Web Service de API existente. Não misture os arquivos do MiraServer com o frontend e não substitua o serviço de API pelo site estático.
+
+Os nomes assets__... e MiraDM__... são intencionais: as subpastas foram achatadas para deixar todos os arquivos diretamente na raiz.
