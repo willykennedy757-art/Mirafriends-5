@@ -1,0 +1,12 @@
+DOCUMENTO HISTÓRICO 4.1.2 — configuração substituída na versão 4.2.1.
+
+MIRAFRIENDS REVOLUTION 4.1.2
+
+1) Este pacote é uma atualização de arquivos do app existente. Ele aponta para https://mirafriends-big-update.onrender.com.
+2) O contrato esperado da API continua sendo 3.0.0.
+3) O MiraDM de mensagens e o MiraDM Admin agora guardam sessões próprias. As credenciais e os papéis ainda são os da conta central; o backend não cria uma base de usuários separada.
+4) Esta revisão também fixa a expiração dos Stories em 24 horas, inclui rotas para editar/excluir posts e comentários, e adiciona anexos de áudio nas mensagens.
+5) Para o painel de etiquetas funcionar e as rotas novas ficarem disponíveis, publique o ZIP do servidor 3.0.0 atualizado no mesmo serviço/repositório Render escolhido. A extensão cria uma tabela aditiva `mf_user_labels`.
+6) Não apague a base PostgreSQL nem substitua `DATABASE_URL` ou `JWT_SECRET`.
+
+Verificação local desta revisão: sintaxe Node dos scripts JavaScript, sintaxe do servidor, e testes estáticos do contrato. O teste externo confirmou que a raiz do serviço novo respondeu `online` / API `3.0.0`; não foi possível ler a rota `/health` nesta sessão, então a ligação ao banco de produção permanece sem confirmação independente.
