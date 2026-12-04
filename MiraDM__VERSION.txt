@@ -1,0 +1,1 @@
+MiraDM 5.3.0 — painel integrado com configuração do Mirax, exclusão administrativa de perfis e API central MiraServer 5.3.0

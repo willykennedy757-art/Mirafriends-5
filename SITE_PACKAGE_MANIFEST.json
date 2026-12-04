@@ -1,0 +1,1173 @@
+{
+  "name": "MiraFriends Web 5.3.1 + MiraDM integrado",
+  "version": "5.3.1",
+  "file_count": 226,
+  "all_files_in_zip_root": true,
+  "split_archives": 3,
+  "max_files_per_archive": 100,
+  "files_per_archive": [
+    100,
+    100,
+    26
+  ],
+  "api_version": "5.3.0",
+  "api_base": "https://mirafriends-big-update.onrender.com",
+  "backend_modified": false,
+  "publish_directory": ".",
+  "friendship_system": "requests, acceptance, decline; new messages blocked unless friendship exists on server",
+  "fixed_miraculous_themes": 19,
+  "theme_modes": [
+    "dark",
+    "light"
+  ],
+  "official_account_badge": "✦ Conta oficial",
+  "notifications": "persistent inbox + Socket.IO + client polling; Web Push optional with VAPID",
+  "files": [
+    {
+      "path": "APP_BACKLOG_4.2.md",
+      "size_bytes": 3441,
+      "sha256": "c00ae612ca1e604a09b406f424c260c6c2f8689cfaf7ce3668a74e05145e609e"
+    },
+    {
+      "path": "APP_BACKLOG_4.3.md",
+      "size_bytes": 5452,
+      "sha256": "47fe56acf3fda147390ed1eb9f0d0b9c251e5bea0aa4f217f604c24b1836137a"
+    },
+    {
+      "path": "APP_BACKLOG_4.4.md",
+      "size_bytes": 2204,
+      "sha256": "70fb2e422155e82b4254b0426d8dbd24fe79cf2acc80e352b71a54ca23e98221"
+    },
+    {
+      "path": "ATUALIZACAO_MIRAFRIENDS_5.3.1.md",
+      "size_bytes": 4613,
+      "sha256": "5a9cf994a63df25a09f975e93acaa3182243a6cdf05156a0fee4a509ba9ef900"
+    },
+    {
+      "path": "CHANGELOG_3.2.1.md",
+      "size_bytes": 672,
+      "sha256": "ed5cff5392a84d90a3b92cbcc0bff9252d71db86a488f32fa24124f6b922309a"
+    },
+    {
+      "path": "CHANGELOG_3.3.0.md",
+      "size_bytes": 1171,
+      "sha256": "2623045bc3e33e606233801ce2d06f51df8f75f060e37248e4b86dadcfb16a18"
+    },
+    {
+      "path": "CHANGELOG_3.4.0.md",
+      "size_bytes": 1765,
+      "sha256": "61fd3b4716790a89489dca0a32382a025a7b2848930f68b0e52d25781565ef4a"
+    },
+    {
+      "path": "CHANGELOG_3.4.1.md",
+      "size_bytes": 709,
+      "sha256": "e5f6e45dc46a213d32ee0260d6e92038a0f2f25e6e72e1b8e01d288fef7b23e9"
+    },
+    {
+      "path": "CHANGELOG_3.5.0.md",
+      "size_bytes": 2878,
+      "sha256": "92b92e1c0b23795fee5af470517d2d57b98bdd14a4bb57faf4d9088f5cec5b1d"
+    },
+    {
+      "path": "CHANGELOG_3.5.1.md",
+      "size_bytes": 640,
+      "sha256": "90c4e46d7d6811767b99d9dd18208209375c9c72aea4182893bba4ddff214468"
+    },
+    {
+      "path": "CHANGELOG_3.6.0.md",
+      "size_bytes": 1478,
+      "sha256": "2583fb282a5ceb9bfe609fe7120fc208e7cb64714e8a17d34c237b62bd6e47be"
+    },
+    {
+      "path": "CHANGELOG_3.6.1.md",
+      "size_bytes": 763,
+      "sha256": "0f4cd9d1a302b29a935ecc08e16a0c270ff70f0df405254da6665bd15e0f5205"
+    },
+    {
+      "path": "CHANGELOG_4.0.0.md",
+      "size_bytes": 1956,
+      "sha256": "35c6fb85e49afc71ce5b1a7402ea70897fa4f7d1f67fec903f81acbcceb9b913"
+    },
+    {
+      "path": "CHANGELOG_4.0.1.md",
+      "size_bytes": 1101,
+      "sha256": "ea84c8378ef559cac74369e5896aeb13e74da5a8e6339c3592b978795f19a282"
+    },
+    {
+      "path": "CHANGELOG_4.1.0.md",
+      "size_bytes": 1034,
+      "sha256": "95fd76276932bcf5b7d69b3514c69fce8a5b056b5dac61ac47b11dc6f731ab97"
+    },
+    {
+      "path": "CHANGELOG_4.1.1.md",
+      "size_bytes": 484,
+      "sha256": "2ad4b4bf325b2f8bf4297ff571dbeab1f7ed9f13278cc385f0a9303aaefe42c9"
+    },
+    {
+      "path": "CHANGELOG_4.1.2.md",
+      "size_bytes": 1222,
+      "sha256": "bb1c59dc46327cf5b0333acf43d98c212dee220bfc8f1de83e83896eaa7b8d9a"
+    },
+    {
+      "path": "CHANGELOG_4.2.0.md",
+      "size_bytes": 987,
+      "sha256": "b8a71da2685810676083e8338a31d6e1ef9277338f899e52ae7525aada51f29a"
+    },
+    {
+      "path": "CHANGELOG_4.2.1.md",
+      "size_bytes": 490,
+      "sha256": "9345986f7f3fd001fe3f92a86ae056699c4f29d4a0f7a874985a75ec674bb53d"
+    },
+    {
+      "path": "CHANGELOG_4.3.0.md",
+      "size_bytes": 342,
+      "sha256": "c1ad717c8cb04186b1b6ec8777f101bf8495de41aff19d9afba71133628f8426"
+    },
+    {
+      "path": "CHANGELOG_4.4.0.md",
+      "size_bytes": 2400,
+      "sha256": "7f0e0b226bfc08aa9b6f802778b3f6a7525611bae558ffcf18cc85903a59487d"
+    },
+    {
+      "path": "CHANGELOG_4.4.1.md",
+      "size_bytes": 664,
+      "sha256": "33118e83b48d2640edc516bd7a11e095bb2cf56decf639a77ef7315c78c043a5"
+    },
+    {
+      "path": "CHANGELOG_4.4.2.md",
+      "size_bytes": 616,
+      "sha256": "e1f502f2884758189ef99a5dbc36a70977a9b7fee05107df41c7120a5de91ab4"
+    },
+    {
+      "path": "CHANGELOG_4.5.0.md",
+      "size_bytes": 653,
+      "sha256": "5cdcf78c279e27c6d07eaa85d6179d958026fd9be534d00d5b563108df10d918"
+    },
+    {
+      "path": "CHANGELOG_4.6.0.md",
+      "size_bytes": 943,
+      "sha256": "60d8d3dcc59e8b31408147c85a1847a890c8a13b900d4be8112018bc827af1b1"
+    },
+    {
+      "path": "CHANGELOG_4.6.1.md",
+      "size_bytes": 995,
+      "sha256": "4dc7c925bee9bdd190a22e74ca6d56965456ebae48b7e74f08eb95198b1060f0"
+    },
+    {
+      "path": "CHANGELOG_4.7.0.md",
+      "size_bytes": 1169,
+      "sha256": "96d2fe209ccbcd4d1c3eeb0fd7bd8dd77345931eb9a9bcf1b48998fb8f0be710"
+    },
+    {
+      "path": "CHANGELOG_5.0.3.md",
+      "size_bytes": 2185,
+      "sha256": "90665685b7a142121b5511138d06ae3bd190d08b0f04471678a9bfc5d4011798"
+    },
+    {
+      "path": "CHANGELOG_5.0.4.md",
+      "size_bytes": 1345,
+      "sha256": "1eb4c2c7e1d76724c7ee6195b933065d6072e1a22de698fcbf6aefcd52949a92"
+    },
+    {
+      "path": "CHANGELOG_5.1.0.md",
+      "size_bytes": 3046,
+      "sha256": "f82e8174e55be1917fe9f615e3eb7afb7d251d23f0c3f46b645e6e6604663783"
+    },
+    {
+      "path": "CHANGELOG_5.2.0.md",
+      "size_bytes": 1584,
+      "sha256": "ce22eda40cceae5c2649be3cfddcec3303410c131d81d9d60ba36bcb36a6a49c"
+    },
+    {
+      "path": "INSTRUCOES_APPMINT.txt",
+      "size_bytes": 566,
+      "sha256": "41722e8b7c40df8b8aa2bc85218089361fda6cfb46c15ff686986c14d5078c4a"
+    },
+    {
+      "path": "INSTRUCOES_GITHUB_TRES_PARTES.txt",
+      "size_bytes": 1213,
+      "sha256": "aa9df8bc8179428605ce88dbfb0d2cc8dc9d506a4571cc3009897ddb361b37bd"
+    },
+    {
+      "path": "LEIA-ME_MIRAFRIENDS_MIRADM.txt",
+      "size_bytes": 877,
+      "sha256": "97e4df3c84a78ef02225b1dd61669264f1d0d2e399dc82eae10270464afd1bcc"
+    },
+    {
+      "path": "LEIA-ME_REVISAO_4.1.2.txt",
+      "size_bytes": 1302,
+      "sha256": "38994ade638435a1897efa609d93b41cf2412bda1209423694cb9dbf69748af3"
+    },
+    {
+      "path": "MIRAFRIENDS_5.0.1_RELATORIO.md",
+      "size_bytes": 737,
+      "sha256": "be90fb00c45acabac5e50731ad7c2c849078752ed1c2a3086d5cbb9d365b3b6a"
+    },
+    {
+      "path": "MIRAFRIENDS_5.0_RELATORIO.md",
+      "size_bytes": 2870,
+      "sha256": "c9eaee13182f913325ad218e41115e588d03131ca95e5ed73d82185500d9403b"
+    },
+    {
+      "path": "MIRAGAMES_3D_UPDATE.md",
+      "size_bytes": 1591,
+      "sha256": "da36c59296a97aebf26bbc09d665739f6230dc8f0b63b6e5e22160f63c022bb0"
+    },
+    {
+      "path": "MOBILE_BUILD.md",
+      "size_bytes": 1081,
+      "sha256": "2abc3f5871930c3cee4e0f58d1e462b8f1a238f07f88854de74c87eb9818651b"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_2.0.0.md",
+      "size_bytes": 1136,
+      "sha256": "0f744a939811e7d6c285dce62b1369d7c6cfc18b21b8c7875fdbcd68cb1b097b"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_2.1.0.md",
+      "size_bytes": 539,
+      "sha256": "affbee6731f776b26627971a3b1233d544ec414475f894b26df68a88cb772b35"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_4.1.0.md",
+      "size_bytes": 406,
+      "sha256": "57949478ec40d7c02e9abc83556b0c862f1ef5fd90a30d603391ac9723b63a52"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_4.1.2.md",
+      "size_bytes": 395,
+      "sha256": "38014f7270f112e746088ead3b8b255b978036615a3e9e34d15a0ce55709c761"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_4.2.1.md",
+      "size_bytes": 196,
+      "sha256": "c5137bcaef60b4f07238b9de213d8ae3c79ed8777dc9a41bbb931dd940ec4a6c"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_4.4.0.md",
+      "size_bytes": 660,
+      "sha256": "9cb22d7a419d54be36288014cd22a9f5992519174497717fe95eaa7134a88451"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_5.1.0.md",
+      "size_bytes": 476,
+      "sha256": "eedd41ca21304c6266aa9c9a199abc7bd3d2ec6dd033d2fe67ee3d23f80f06e5"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_5.1.1.md",
+      "size_bytes": 322,
+      "sha256": "fc9f7a2f6260b00fb92919b6baf0d38aa22e4418b992b7b1a521fdd5c4fe4947"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_5.3.0.md",
+      "size_bytes": 407,
+      "sha256": "6c0e2e8a6ecbd08fae314906b997070b7e1ad3b62f2f78e75a4adb2fece73665"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_ADMIN_4.4.4.md",
+      "size_bytes": 409,
+      "sha256": "4548b2e1ee003111514b160c5aa740126476e86f43636131f4cfce684c4331db"
+    },
+    {
+      "path": "MiraDM__PACKAGE_MANIFEST.json",
+      "size_bytes": 3871,
+      "sha256": "a840057d2bbb3a921e027d061bb4dae709c7aec786613aaf04837cabfc870576"
+    },
+    {
+      "path": "MiraDM__README.md",
+      "size_bytes": 932,
+      "sha256": "f42d4168f67011cdf38cd4801ef3b75e7aea5cfd20c522a3fcd3c8a39bfdcc5b"
+    },
+    {
+      "path": "MiraDM__VERSION.txt",
+      "size_bytes": 129,
+      "sha256": "97121e5c139ce48ad31674db8b0af52cf476072748701a0c03a1b6b597b0c1f6"
+    },
+    {
+      "path": "MiraDM__admin__index.html",
+      "size_bytes": 66825,
+      "sha256": "1deb5c05dd55b071f218a6d890397d1a8af0c0b5e698dbf28ba580d4db200b13"
+    },
+    {
+      "path": "MiraDM__app.css",
+      "size_bytes": 16290,
+      "sha256": "e616cd53f911b906b693fb086081f1115352c1fea70d996a7eb4537340e09875"
+    },
+    {
+      "path": "MiraDM__app.js",
+      "size_bytes": 37009,
+      "sha256": "aff0390dc004a6fb9e23b2a81176ce39cd54bfb4c48ea1b06480b2e605660337"
+    },
+    {
+      "path": "MiraDM__assets__icon.svg",
+      "size_bytes": 597,
+      "sha256": "1e34ac2763a56474fe86629a95babf8479ab528284755c7cc13b0da5a098dac6"
+    },
+    {
+      "path": "MiraDM__assets__logo.svg",
+      "size_bytes": 492,
+      "sha256": "27c8b510c7e0749986cc5ea1b018e662f0b653eabe10b9ef7b94cfc23d1e5a31"
+    },
+    {
+      "path": "MiraDM__assets__pwa-192.png",
+      "size_bytes": 16880,
+      "sha256": "826a5a34e4afd7732194bf9f89a5aab151aec34a9a5a69c6d40bb15f1a758e05"
+    },
+    {
+      "path": "MiraDM__assets__pwa-512.png",
+      "size_bytes": 49909,
+      "sha256": "83a9878b07ac63c8a7e7c9f66e8f0780d36b3076809ec08dca51da95baab7a49"
+    },
+    {
+      "path": "MiraDM__index.html",
+      "size_bytes": 7773,
+      "sha256": "7e4f99cd87dbaace06d96c751f8e782f2440c44ac05f917db911a87b2197a684"
+    },
+    {
+      "path": "MiraDM__manifest.webmanifest",
+      "size_bytes": 709,
+      "sha256": "e1ebb3f1c55de1d0828404f9f97150036d25f84b3c2d4e0265fbdb09ea3f330e"
+    },
+    {
+      "path": "MiraDM__mf-cloud-config.js",
+      "size_bytes": 317,
+      "sha256": "85a31ca4806c91abb883d0e3dbd95b6df1e55eaf263a8d446e74d9b8eaba2708"
+    },
+    {
+      "path": "PUBLICAR_SITE_NO_RENDER.txt",
+      "size_bytes": 1000,
+      "sha256": "f05614933e21d4504109a7a8ab23d8cbfedb63b65f2971b10e3c427bb1106f28"
+    },
+    {
+      "path": "README_BIG_UPDATE.md",
+      "size_bytes": 1153,
+      "sha256": "590a240e186376ae4a339baf0f88cf3d448b3fc6459e70135f66b91ac729e4d4"
+    },
+    {
+      "path": "README_REVOLUTION_4.2.0.md",
+      "size_bytes": 682,
+      "sha256": "380256a8c1d35f7caa32a1b98edbd85ab77d63386f2fe22470ef770c413e7c76"
+    },
+    {
+      "path": "README_REVOLUTION_4.2.1.md",
+      "size_bytes": 444,
+      "sha256": "efec1c74adf03895f5c6f56877e0f5d5920dc2616816ed46aa9547c88b787623"
+    },
+    {
+      "path": "README_WEB_4.5.0.md",
+      "size_bytes": 999,
+      "sha256": "27cdd994bc4d92ea00d95f4b7aba381f32627e4fb5003f35cf499253c4c0f875"
+    },
+    {
+      "path": "README_WEB_4.6.0.md",
+      "size_bytes": 2047,
+      "sha256": "7323a85f9e4a5c85b2763f7048a0f470f2d4b216f6cb7aa0fbccd445af5e2cdb"
+    },
+    {
+      "path": "README_WEB_4.6.1.md",
+      "size_bytes": 1636,
+      "sha256": "d58c3944b2734835caa65be57680ab8a5ed0ccd102bc1ecc9aa7171351357433"
+    },
+    {
+      "path": "README_WEB_4.7.0.md",
+      "size_bytes": 1622,
+      "sha256": "8087cadb716a4773c6147e4520e5d6ad0372db2340dc53f1e89c32ab2b9ae8e7"
+    },
+    {
+      "path": "README_WEB_5.0.0.md",
+      "size_bytes": 1345,
+      "sha256": "f1950e6f00c376ec761f54c0c9f3de89fa643b8e8285763d5f9116428811be16"
+    },
+    {
+      "path": "RELATORIO_ALTERACOES_BIG_UPDATE.md",
+      "size_bytes": 4005,
+      "sha256": "b636c62284eb2cfa4b33b09fa20664bc3d7800ed60f5d7816148d878bdfb7497"
+    },
+    {
+      "path": "RELATORIO_BIG_UPDATE.md",
+      "size_bytes": 8646,
+      "sha256": "b137a80a812e2b257145fb1d0eefe979da40f1cf9650bc8682587da49ea8cf0f"
+    },
+    {
+      "path": "RELATORIO_CORRECAO_4.0.1.md",
+      "size_bytes": 2449,
+      "sha256": "12fea41e6c981452f4c6c2920df1c01bb2d8bb48a28cb4e60dd7c008bbf14564"
+    },
+    {
+      "path": "RELATORIO_INTEGRACAO_4.7.0.md",
+      "size_bytes": 1788,
+      "sha256": "23d0603ccab4934d76a5e8d7f958b296870e9fd4171890734385dde336b81541"
+    },
+    {
+      "path": "RELATORIO_INTEGRACAO_MIRADM_4.6.0.md",
+      "size_bytes": 2318,
+      "sha256": "e155436aa1a94f97e1366e30c2b16e27eb202dd4ff3f638f655de430b1517550"
+    },
+    {
+      "path": "RELATORIO_TESTES_4.6.0.md",
+      "size_bytes": 1551,
+      "sha256": "bf5bf9a87324f22fa86c33c5739c64b9429372667aba07949dc7ab83885e1d4a"
+    },
+    {
+      "path": "RELATORIO_TESTES_4.6.1.md",
+      "size_bytes": 1261,
+      "sha256": "81db03f30e4b06cb957ab8a91516407ccd32a125b69cef6fa22a779c439c6586"
+    },
+    {
+      "path": "RELATORIO_TESTES_4.7.0.md",
+      "size_bytes": 1139,
+      "sha256": "99e9b4eeb0ba742dd1f183590381c46ea6bc92524f19c10c1f78a604cf26bb65"
+    },
+    {
+      "path": "RELATORIO_TESTES_BIG_UPDATE.md",
+      "size_bytes": 3126,
+      "sha256": "c5247b813772880c985bdc22c44c449d0293bd226f886eb364e8f24c22c65587"
+    },
+    {
+      "path": "SERVER_MIRA_FRIENDS_NOTA.txt",
+      "size_bytes": 259,
+      "sha256": "bb9928b25d4b25bb8bd9371904c581568348068a200ec746ea16ab69264ac089"
+    },
+    {
+      "path": "VERSION",
+      "size_bytes": 50,
+      "sha256": "b1ce6e2fbcc06625be9e3d863747552ba9b86937cec1b51409bb71e6d76820da"
+    },
+    {
+      "path": "VERSION.txt",
+      "size_bytes": 50,
+      "sha256": "b1ce6e2fbcc06625be9e3d863747552ba9b86937cec1b51409bb71e6d76820da"
+    },
+    {
+      "path": "app.css",
+      "size_bytes": 108498,
+      "sha256": "282a19752dadfe894da02b776f659b41c4fba799a91a0b5abcb74c58ee28d5f9"
+    },
+    {
+      "path": "app.js",
+      "size_bytes": 185791,
+      "sha256": "e965c392bb6ee0c092e6e8038f70800bd9b47352400ee6e0d6ecf5c8123da7ac"
+    },
+    {
+      "path": "assets__apple-touch-icon.png",
+      "size_bytes": 28638,
+      "sha256": "e03a2c9e061d0638d834a99e36f158854ed60d4ae886bb38f1a0834efb3f445f"
+    },
+    {
+      "path": "assets__icon.svg",
+      "size_bytes": 597,
+      "sha256": "1e34ac2763a56474fe86629a95babf8479ab528284755c7cc13b0da5a098dac6"
+    },
+    {
+      "path": "assets__kwami__birth-reference.jpg",
+      "size_bytes": 99481,
+      "sha256": "c4b7334d8a2ef45ff92868d1c69818d36cc5f224ccf3f7eebd426055e0cea32a"
+    },
+    {
+      "path": "assets__kwami__food__abelha.png",
+      "size_bytes": 52477,
+      "sha256": "a4a76af9e19af95f3a3a87abf05c25d3b46851855a7ebaf6ebd7da76f9d0bd10"
+    },
+    {
+      "path": "assets__kwami__food__base.png",
+      "size_bytes": 80969,
+      "sha256": "30ec5f37c74b03e5b4d4248fe4a1913f830ac0754c0abbf2c4fc0a91b7f730ce"
+    },
+    {
+      "path": "assets__kwami__food__boi.png",
+      "size_bytes": 43127,
+      "sha256": "6fdb88c671819c50619c89ff447392caede3f73a8148d9803b9a4aa629be3cbc"
+    },
+    {
+      "path": "assets__kwami__food__borboleta.png",
+      "size_bytes": 53057,
+      "sha256": "0ee40b6131a13b30a74d09c624113804c27f040479d12e0840b40e60ff80f117"
+    },
+    {
+      "path": "assets__kwami__food__cabra.png",
+      "size_bytes": 36868,
+      "sha256": "c410b9258fb431e8440b94f298e3314c0eaef07b4ac02750a8ed0004f668dd54"
+    },
+    {
+      "path": "assets__kwami__food__cao.png",
+      "size_bytes": 49106,
+      "sha256": "cabd0760b4d7220aa192588ae35145a369317fcc2a267a793f96b3217b84d8c4"
+    },
+    {
+      "path": "assets__kwami__food__cavalo.png",
+      "size_bytes": 48858,
+      "sha256": "297c16589c82624d21f63047269f9832de52af8ecfe080723a96515513c92521"
+    },
+    {
+      "path": "assets__kwami__food__coelho.png",
+      "size_bytes": 49532,
+      "sha256": "ca213882fbc2d59843c53cc5f24f15338bf64a8f4ea99c82655fcf8c0e151393"
+    },
+    {
+      "path": "assets__kwami__food__dragao.png",
+      "size_bytes": 43781,
+      "sha256": "40b02f4a58c281442e68ac9c7dc151edfa286f791b8c30b37248485097e1fc82"
+    },
+    {
+      "path": "assets__kwami__food__galo.png",
+      "size_bytes": 41972,
+      "sha256": "251694dece0aed41ccca1de7bddc0354f958dd70ecb4510695b3ec0b2ead1b4a"
+    },
+    {
+      "path": "assets__kwami__food__gato.png",
+      "size_bytes": 50164,
+      "sha256": "fac0b2d4a1a26c1f8faa1563eab3786347595c44eee0940eb5d49ff7b8f86188"
+    },
+    {
+      "path": "assets__kwami__food__joaninha.png",
+      "size_bytes": 48280,
+      "sha256": "4ee4d41ac06574b191da35d8d09e9d64ca2dbc5d9fedb80044b2d9b16d9f76b4"
+    },
+    {
+      "path": "assets__kwami__food__macaco.png",
+      "size_bytes": 50018,
+      "sha256": "38cc81f5ef44393643d4b05e0fcf9e39b4c783d36594c7ca1b2fd634448a2b64"
+    },
+    {
+      "path": "assets__kwami__food__pavao.png",
+      "size_bytes": 45111,
+      "sha256": "629093b6c7439ddd2db43a72e86d1e1276acc1dd3d57897fe8f471ed44bf9996"
+    },
+    {
+      "path": "assets__kwami__food__porco.png",
+      "size_bytes": 54488,
+      "sha256": "db502977fa238bd5964da0791889ca03ab17de14de91a4b1ea076698e2a4ee8d"
+    },
+    {
+      "path": "assets__kwami__food__raposa.png",
+      "size_bytes": 48803,
+      "sha256": "9c1d40ba752244e60052e3ab77fd9eeffbf844f914826e526100322dff885edc"
+    },
+    {
+      "path": "assets__kwami__food__rato.png",
+      "size_bytes": 35581,
+      "sha256": "9a0c2bea39c17b3794ea0292360272af83f63875d5d1a891870b3dcd8908319a"
+    },
+    {
+      "path": "assets__kwami__food__serpente.png",
+      "size_bytes": 49573,
+      "sha256": "8e4821c035d6e26d0120eb0a4ec85c59becf0cb0275cb3d14d281f2374b48b84"
+    },
+    {
+      "path": "assets__kwami__food__tartaruga.png",
+      "size_bytes": 47088,
+      "sha256": "296dff78da7c9126c87a05e308814a27fe8efb553b51c9dbc3b684eeb7842c7d"
+    },
+    {
+      "path": "assets__kwami__food__tigre.png",
+      "size_bytes": 47012,
+      "sha256": "06410fdc46e720b8d6a6e3be2bb04aa6e2e922058e7cb92e0be70c7db26d7be0"
+    },
+    {
+      "path": "assets__login__snowy-mountains.jpg",
+      "size_bytes": 70933,
+      "sha256": "acf4dcf0b6891d4c9a28e359e4d050bb4b179868ef6569f5d9f9a8839b09f840"
+    },
+    {
+      "path": "assets__logo.svg",
+      "size_bytes": 492,
+      "sha256": "27c8b510c7e0749986cc5ea1b018e662f0b653eabe10b9ef7b94cfc23d1e5a31"
+    },
+    {
+      "path": "assets__miraculous-selector-wheel.jpg",
+      "size_bytes": 38998,
+      "sha256": "31fbc5045e7ca99d18df855497f1c4e720bb93808fb67536123c9892db71af38"
+    },
+    {
+      "path": "assets__miraculous__abelha__decor-1.jpg",
+      "size_bytes": 40995,
+      "sha256": "5e8afa5cd259b3e4320a91d703e9b6bc27f6279f0beede10daac3568acfc7421"
+    },
+    {
+      "path": "assets__miraculous__abelha__decor-2.jpg",
+      "size_bytes": 57762,
+      "sha256": "9d862830a67f8f9eeee477c47ef4441fbf548a28e2eaa18a71a37ba546f871bb"
+    },
+    {
+      "path": "assets__miraculous__abelha__kwami.png",
+      "size_bytes": 9551,
+      "sha256": "8e785af75ad509b73a07b70fd99a6f94f0cb227921d2b3704df856970c89950b"
+    },
+    {
+      "path": "assets__miraculous__abelha__symbol.png",
+      "size_bytes": 176283,
+      "sha256": "8731e1776064f69c18c65097c50b9e85d8c4bb7967cd448d4cb97460fac97958"
+    },
+    {
+      "path": "assets__miraculous__abelha__wallpaper.jpg",
+      "size_bytes": 88127,
+      "sha256": "6ba76879b73407c34cd5522b3804e2b43166b9aacb749b3b57fe7c8b3095829b"
+    },
+    {
+      "path": "assets__miraculous__boi__decor-1.jpg",
+      "size_bytes": 47173,
+      "sha256": "8120cc77ed602b79b0ad5a3e55716ddd2b030977aaf2ae9328af17d9b7564ccc"
+    },
+    {
+      "path": "assets__miraculous__boi__decor-2.jpg",
+      "size_bytes": 38290,
+      "sha256": "601ca70b88ce6121098d4726379d9defd46e8860b4c7eb56d6dc5a62a75448e0"
+    },
+    {
+      "path": "assets__miraculous__boi__kwami.png",
+      "size_bytes": 12056,
+      "sha256": "9003f15ac42ea110908b7e597161375be0e37af4cdb25c9db20a58a575264292"
+    },
+    {
+      "path": "assets__miraculous__boi__symbol.png",
+      "size_bytes": 134412,
+      "sha256": "c85c8f212a1536d717a29fab7ac0ba615c9def3f395b84b182a26dfa5925bda5"
+    },
+    {
+      "path": "assets__miraculous__boi__wallpaper.jpg",
+      "size_bytes": 57540,
+      "sha256": "0e31598b831d09e1814ea2b97615864a7010af843a047f04f2b75a6067b97393"
+    },
+    {
+      "path": "assets__miraculous__borboleta__decor-1.jpg",
+      "size_bytes": 57804,
+      "sha256": "f741c550cb294c728697002600ab2a5ad818f39077c94f4e6042310d404ffd86"
+    },
+    {
+      "path": "assets__miraculous__borboleta__decor-2.jpg",
+      "size_bytes": 58362,
+      "sha256": "848813c90c95c4dbff6568235fa286d770e32223baf79617490f29b7d8f5e409"
+    },
+    {
+      "path": "assets__miraculous__borboleta__kwami.png",
+      "size_bytes": 10288,
+      "sha256": "4747690e3349e5ada32e87e881be7dfd429c9c58ad2c461a207dea4f875e6e31"
+    },
+    {
+      "path": "assets__miraculous__borboleta__symbol.png",
+      "size_bytes": 198832,
+      "sha256": "708f64492e373ce1467acf8a36837ac54d23cac836be7661ee40f10c5852bcd1"
+    },
+    {
+      "path": "assets__miraculous__borboleta__wallpaper.jpg",
+      "size_bytes": 56228,
+      "sha256": "7db6f4f65705a027d6c63eefe06e1b76242a0b8975dba725a954517df0238ae5"
+    },
+    {
+      "path": "assets__miraculous__cabra__decor-1.jpg",
+      "size_bytes": 48161,
+      "sha256": "975e6f137c2434b4869625d750abdd6e36e6aa50131161dc2c0e365e66958bcb"
+    },
+    {
+      "path": "assets__miraculous__cabra__decor-2.jpg",
+      "size_bytes": 46613,
+      "sha256": "31a867085283de88a8a1212cd7ac6d986516889a8e07a6bef2beaf12b6f6e0ad"
+    },
+    {
+      "path": "assets__miraculous__cabra__kwami.png",
+      "size_bytes": 16069,
+      "sha256": "f87f12de13cfab3601fb936a2c92a6141151db62636855a567010cce4362a8ef"
+    },
+    {
+      "path": "assets__miraculous__cabra__symbol.png",
+      "size_bytes": 103171,
+      "sha256": "1b276178beb9fadeff54d1a99f5c779aa7e164ddfb42cdea053f3ec893108f84"
+    },
+    {
+      "path": "assets__miraculous__cabra__wallpaper.jpg",
+      "size_bytes": 72814,
+      "sha256": "6edcb6d4ac82c5c56ac757947b930daba28ec38386c47330664a3f151b65407c"
+    },
+    {
+      "path": "assets__miraculous__cao__decor-1.jpg",
+      "size_bytes": 54297,
+      "sha256": "7db07cd9915cc6a0228fe8f633dae258b9fb61f34ffa7806eb04a1692feecf18"
+    },
+    {
+      "path": "assets__miraculous__cao__decor-2.jpg",
+      "size_bytes": 56628,
+      "sha256": "bbb76fe1de1ac3ed6e5ddca7f3922eec761e6cbee1e633d6bb5f43960eb47692"
+    },
+    {
+      "path": "assets__miraculous__cao__kwami.png",
+      "size_bytes": 15793,
+      "sha256": "034e1cc55a8c1acd88508ce121e53be1335e988e1f5fa7568a6e324114c55fce"
+    },
+    {
+      "path": "assets__miraculous__cao__symbol.png",
+      "size_bytes": 164642,
+      "sha256": "c0dbb732e27ae974af60e18f8ba643cd026a55c98853580575b127a662232138"
+    },
+    {
+      "path": "assets__miraculous__cao__wallpaper.jpg",
+      "size_bytes": 55471,
+      "sha256": "34e5daf17ec9fea210122f4ae1c98bc697f0693775138809cae8c37f1604e006"
+    },
+    {
+      "path": "assets__miraculous__cavalo__decor-1.jpg",
+      "size_bytes": 38577,
+      "sha256": "1ae022a94422841197ec7698c2f45c9a3d15fe5b9dda4875b54c1f5227ae5cc5"
+    },
+    {
+      "path": "assets__miraculous__cavalo__decor-2.jpg",
+      "size_bytes": 43909,
+      "sha256": "64065c4e1c4f589303f6ac10a1da44805ed57231560b8c68310e92288139e4f2"
+    },
+    {
+      "path": "assets__miraculous__cavalo__kwami.png",
+      "size_bytes": 11668,
+      "sha256": "5f9a2207c4f76f04d76b758640a9eb819e3d9c73eeea2fc4d3565a4327e91596"
+    },
+    {
+      "path": "assets__miraculous__cavalo__symbol.png",
+      "size_bytes": 136918,
+      "sha256": "cb1aad816cf3e4bab9d8d67fec1a697e4968a1eed1a3e9eb8fba16b11458e913"
+    },
+    {
+      "path": "assets__miraculous__cavalo__wallpaper.jpg",
+      "size_bytes": 55135,
+      "sha256": "3c794178933349601fc6dda42138359cdee5103f64e67569a3e347b616919a48"
+    },
+    {
+      "path": "assets__miraculous__coelho__decor-1.jpg",
+      "size_bytes": 62338,
+      "sha256": "77549fc0194e066636dc7ee9c4bfc683462c72caf762150768c2cc053bfbaeb7"
+    },
+    {
+      "path": "assets__miraculous__coelho__decor-2.jpg",
+      "size_bytes": 42183,
+      "sha256": "a787d5aea31244d4aaa6d8757daa195be15939ae8c9c5180c19d99c4d1c379b4"
+    },
+    {
+      "path": "assets__miraculous__coelho__kwami.png",
+      "size_bytes": 12119,
+      "sha256": "d795bd6a52087f909b66db32d69dbc66c0ba21ac1f473a612bd22d0f96f09cca"
+    },
+    {
+      "path": "assets__miraculous__coelho__symbol.png",
+      "size_bytes": 148564,
+      "sha256": "7c92de1ba820caca441dacd9191537ee3206653c48f37f1f29fde1fe2758de77"
+    },
+    {
+      "path": "assets__miraculous__coelho__wallpaper.jpg",
+      "size_bytes": 95507,
+      "sha256": "d9f1860942c1ce78f896567da0cc4e83feb76794d504805d1744d56082a1e01c"
+    },
+    {
+      "path": "assets__miraculous__dragao__decor-1.jpg",
+      "size_bytes": 32067,
+      "sha256": "cc9b65ea6f23b571e00721cce9ead8389a11759ea72c89b74d98c928e4d9a9c8"
+    },
+    {
+      "path": "assets__miraculous__dragao__decor-2.jpg",
+      "size_bytes": 51998,
+      "sha256": "e97a6981714a5a5a09493652391025631a813b92ab05d337a130f6d7e8ff670f"
+    },
+    {
+      "path": "assets__miraculous__dragao__kwami.png",
+      "size_bytes": 14142,
+      "sha256": "96b9903d883e1e2a907f4f114134ad4427a6535ade372e3e3b5401d572a61a09"
+    },
+    {
+      "path": "assets__miraculous__dragao__symbol.png",
+      "size_bytes": 157367,
+      "sha256": "118461a8d8124d7c42f39a277bdcfac05fe0f34bd46d74292668045eec6ef4af"
+    },
+    {
+      "path": "assets__miraculous__dragao__wallpaper.jpg",
+      "size_bytes": 54748,
+      "sha256": "3427f1680c4d6665f2213f251174ebb41cd05cc6d77980615ac6ec8f2f9e0b9b"
+    },
+    {
+      "path": "assets__miraculous__galo__decor-1.jpg",
+      "size_bytes": 43001,
+      "sha256": "09399406ef6a02616af87ef969804ee9088a36f6b5bdfe1a179609c0dc8449a3"
+    },
+    {
+      "path": "assets__miraculous__galo__decor-2.jpg",
+      "size_bytes": 52775,
+      "sha256": "650966670ba07d6901fc31f218366c05ef86bcb89c0fd023269995620b7c457e"
+    },
+    {
+      "path": "assets__miraculous__galo__kwami.png",
+      "size_bytes": 8900,
+      "sha256": "c334694f0d5d2f44eab27468dbd5f9d50b8379b64d5c68feb9cbb21c8a775efe"
+    },
+    {
+      "path": "assets__miraculous__galo__symbol.png",
+      "size_bytes": 227434,
+      "sha256": "d8be86dafa8c2b358508a7e3781c82470a2084f7771caefa4c86859bfc072533"
+    },
+    {
+      "path": "assets__miraculous__galo__wallpaper.jpg",
+      "size_bytes": 66508,
+      "sha256": "48fa096f762287f91682043b9dfe6c34aa65fbdcf5f4ce5caba11a0c72bac4e7"
+    },
+    {
+      "path": "assets__miraculous__gato__decor-1.jpg",
+      "size_bytes": 122724,
+      "sha256": "bd4eea54a9d7ac86a03ed16673d899e46926c8d024f60545dc5c252b5b1dcb8d"
+    },
+    {
+      "path": "assets__miraculous__gato__decor-2.jpg",
+      "size_bytes": 111859,
+      "sha256": "5264e67f957b90825155717f2311fa5df08b4a7aea7370aa3f083f3b565d476c"
+    },
+    {
+      "path": "assets__miraculous__gato__kwami.png",
+      "size_bytes": 10886,
+      "sha256": "eb8a0fa64e1e0b9001f7520603c8585346a99f9bd5e6f54f10dade4941548397"
+    },
+    {
+      "path": "assets__miraculous__gato__symbol.png",
+      "size_bytes": 250121,
+      "sha256": "d886fe91c0bbee711afbe9f6796e41f95f670542fcb40d037ea6747c07b53437"
+    },
+    {
+      "path": "assets__miraculous__gato__wallpaper.jpg",
+      "size_bytes": 71379,
+      "sha256": "e7939f340c270e3d605c01bbad301fe67e5cf918bacd94859e6c26fe1f402e5c"
+    },
+    {
+      "path": "assets__miraculous__joaninha__decor-1.jpg",
+      "size_bytes": 82050,
+      "sha256": "bfe43bdf0ba8e439bb0f16a7d3fc962c0b40135abd514215ac1611f99b7cd21b"
+    },
+    {
+      "path": "assets__miraculous__joaninha__decor-2.jpg",
+      "size_bytes": 56806,
+      "sha256": "f6cfb43fd3d23d089306a8c1623513c2c6fc22091d197268ec9975e2ea73afdb"
+    },
+    {
+      "path": "assets__miraculous__joaninha__kwami.png",
+      "size_bytes": 10727,
+      "sha256": "e9f504a24c88fc44a539354eb1e54cc170f4d483b79060d00fcfd9ef3cade2b2"
+    },
+    {
+      "path": "assets__miraculous__joaninha__symbol.png",
+      "size_bytes": 271638,
+      "sha256": "f7764967f67b4285a943186db69fc877549852215bdd85c2d80bc77124770a8f"
+    },
+    {
+      "path": "assets__miraculous__joaninha__wallpaper.jpg",
+      "size_bytes": 50582,
+      "sha256": "72ca494559a4bde0fbebcf1a6661a57e2d6948548e908f5dbf0466d2635fa0c3"
+    },
+    {
+      "path": "assets__miraculous__macaco__decor-1.jpg",
+      "size_bytes": 72657,
+      "sha256": "149715beef22e657e8ad9c763468708437f7111c191fb8f10560af2af8936af3"
+    },
+    {
+      "path": "assets__miraculous__macaco__decor-2.jpg",
+      "size_bytes": 81201,
+      "sha256": "2a1a4bb6a40dc274404d3f2cc9ed7fde19f66c315e379154224d3f60b52f8bdc"
+    },
+    {
+      "path": "assets__miraculous__macaco__kwami.png",
+      "size_bytes": 12925,
+      "sha256": "f29922bf6e76d1bccba939cec0949126bdca7a0b98fda2fb4adbd696b9f2b12d"
+    },
+    {
+      "path": "assets__miraculous__macaco__symbol.png",
+      "size_bytes": 183421,
+      "sha256": "5543069d03ae6d17379029660494de6f36e71d215b2c59d689fa6f12bb49f8df"
+    },
+    {
+      "path": "assets__miraculous__macaco__wallpaper.jpg",
+      "size_bytes": 72094,
+      "sha256": "f07418532f89de15c7cdea916080331b5af4bc876d37fc00d9b5e04af611004d"
+    },
+    {
+      "path": "assets__miraculous__pavao__decor-1.jpg",
+      "size_bytes": 52609,
+      "sha256": "777951d654401cf0f49a78efca59a492636bfb2ed0fe0960f7c54e9edba2c5ee"
+    },
+    {
+      "path": "assets__miraculous__pavao__decor-2.jpg",
+      "size_bytes": 104685,
+      "sha256": "2d9f4525a1f190da809a35c9da6b0fefee1e9885713617071643d47966940bee"
+    },
+    {
+      "path": "assets__miraculous__pavao__kwami.png",
+      "size_bytes": 13602,
+      "sha256": "e34dc6760764775556f707d1a92b5f992603b7e174e4481c7c47213b85786456"
+    },
+    {
+      "path": "assets__miraculous__pavao__symbol.png",
+      "size_bytes": 213157,
+      "sha256": "561e38c90fa20ce0f36baa87c0ab65b4e63400fcd087b5eedc78a3cc20c21c52"
+    },
+    {
+      "path": "assets__miraculous__pavao__wallpaper.jpg",
+      "size_bytes": 66571,
+      "sha256": "937a6ff5675b38b81df7c69a953490bb3510efa0873029cf8145e9fae11df58f"
+    },
+    {
+      "path": "assets__miraculous__porco__decor-1.jpg",
+      "size_bytes": 46575,
+      "sha256": "2c4e92dd75f38613bbad0e639e86277d68d5ee7a2a3f69c0d67ae003e5f1738e"
+    },
+    {
+      "path": "assets__miraculous__porco__decor-2.jpg",
+      "size_bytes": 42807,
+      "sha256": "039577e484e2a17eecf584e11e9eb93f0ac04636a0b37a0b97d044f13a9b9e9f"
+    },
+    {
+      "path": "assets__miraculous__porco__kwami.png",
+      "size_bytes": 13513,
+      "sha256": "07008f08593f34e9f11db866f54446f45c58a2142ffd1d6b2fc043d3d9723f54"
+    },
+    {
+      "path": "assets__miraculous__porco__symbol.png",
+      "size_bytes": 156039,
+      "sha256": "2fa696f82c1daca73d0264e4104c406db856641ef698cbb76ad854dbebc1aef7"
+    },
+    {
+      "path": "assets__miraculous__porco__wallpaper.jpg",
+      "size_bytes": 75096,
+      "sha256": "53223aab0c076a85d8a3d84d24abf4e2172b8b75e20c8b750bd80ed81c4fe51f"
+    },
+    {
+      "path": "assets__miraculous__raposa__decor-1.jpg",
+      "size_bytes": 67680,
+      "sha256": "e805f7ca98d4fd797a1c5d94aa638a9d71111722cfb1808febc84a92ec05aa30"
+    },
+    {
+      "path": "assets__miraculous__raposa__decor-2.jpg",
+      "size_bytes": 52464,
+      "sha256": "c333ca7f562b878075b59e8dc5bfcffedea2e94ed4e5826a881c86caf28f5bf4"
+    },
+    {
+      "path": "assets__miraculous__raposa__kwami.png",
+      "size_bytes": 15103,
+      "sha256": "b9ad494f92fdf239a373acbe6e54847a3f7ed1ec5a8dc089898d8a2c81345cd0"
+    },
+    {
+      "path": "assets__miraculous__raposa__symbol.png",
+      "size_bytes": 185138,
+      "sha256": "f81ee5b46d1fa3da01152b634ce3f9c1216603210b36ac206d5033cc90b77239"
+    },
+    {
+      "path": "assets__miraculous__raposa__wallpaper.jpg",
+      "size_bytes": 70370,
+      "sha256": "9fc4db0ee9fb9a6015820f591903fec3accc2d4f94bf826192c4df1e1fc376c1"
+    },
+    {
+      "path": "assets__miraculous__rato__decor-1.jpg",
+      "size_bytes": 57453,
+      "sha256": "d0ce187861b6e33da2a5f0a51274345fb6a18b83dfb68853f1d3ef056f0d81ae"
+    },
+    {
+      "path": "assets__miraculous__rato__decor-2.jpg",
+      "size_bytes": 48411,
+      "sha256": "6643d0ba03bb61134dc1833f64779fd8d90d93b8a2920d29415280245dab9249"
+    },
+    {
+      "path": "assets__miraculous__rato__kwami.png",
+      "size_bytes": 9376,
+      "sha256": "83575e5496ab5c066fe57a8254d90d1470a36fde96a1179df9ba86e5f6ca4fec"
+    },
+    {
+      "path": "assets__miraculous__rato__symbol.png",
+      "size_bytes": 75619,
+      "sha256": "35b3c4149a97f58489b7ba558618de36a47197b1ee2b5469567ba1fecf51f415"
+    },
+    {
+      "path": "assets__miraculous__rato__wallpaper.jpg",
+      "size_bytes": 53337,
+      "sha256": "f518de07cbe872c4551c8f1497e60484c00a5d9a4a4b2d56c1f8310e470b9336"
+    },
+    {
+      "path": "assets__miraculous__serpente__decor-1.jpg",
+      "size_bytes": 54911,
+      "sha256": "88b447127473b3c00bc272f5b9b6581e9ae3c9b3c978dee118473a8592693d01"
+    },
+    {
+      "path": "assets__miraculous__serpente__decor-2.jpg",
+      "size_bytes": 48581,
+      "sha256": "bdd5a94ac9df6167e8279570bb7ebf8bff031f6e39ff0693399e06b394ced5de"
+    },
+    {
+      "path": "assets__miraculous__serpente__kwami.png",
+      "size_bytes": 14814,
+      "sha256": "e718bfca1b965c9469ddb4b4f943fac1df0b61765fd82237b92bfff34e0f62d8"
+    },
+    {
+      "path": "assets__miraculous__serpente__symbol.png",
+      "size_bytes": 232029,
+      "sha256": "a9aa0a5f7d8d6a6594aed0310e1d65cb9768020f86194f00c8ef011fc2f7d23a"
+    },
+    {
+      "path": "assets__miraculous__serpente__wallpaper.jpg",
+      "size_bytes": 139904,
+      "sha256": "e7912d3d3e8b4c837bd7331dddc123e11609e2221c672a1d6c5ac1350e2a4b09"
+    },
+    {
+      "path": "assets__miraculous__tartaruga__decor-1.jpg",
+      "size_bytes": 57662,
+      "sha256": "47eb3ddba293ea019afa49e5058f9b57acdf68a1295f96b078273549fd3800cb"
+    },
+    {
+      "path": "assets__miraculous__tartaruga__decor-2.jpg",
+      "size_bytes": 60919,
+      "sha256": "885f97c34705ca304e3990725fda2e2bb4b242818db035e0e7a6c7a1a7e948f2"
+    },
+    {
+      "path": "assets__miraculous__tartaruga__kwami.png",
+      "size_bytes": 8430,
+      "sha256": "3aff77c7d62ae3ccd720e91a040a6ee8ea967194c81a40bd6b6831f626dca15c"
+    },
+    {
+      "path": "assets__miraculous__tartaruga__symbol.png",
+      "size_bytes": 235884,
+      "sha256": "f60ba099c80736b7eba7015654637266855e1524627bbace0b80a4afd1c6867b"
+    },
+    {
+      "path": "assets__miraculous__tartaruga__wallpaper.jpg",
+      "size_bytes": 83808,
+      "sha256": "2c23bf5a4a618ac326e9c911ba9ca726c3511a563c421820cc9d8d0ef9fca97b"
+    },
+    {
+      "path": "assets__miraculous__tigre__decor-1.jpg",
+      "size_bytes": 34188,
+      "sha256": "6e9c96692d44f7cd339193f9b94604d486dac305f92c80aa2f2077cb0d80c4d6"
+    },
+    {
+      "path": "assets__miraculous__tigre__decor-2.jpg",
+      "size_bytes": 42957,
+      "sha256": "a0fe4c18576e97749c42884f2df313bef551fc6a70407c187cd6a4c932cf65e6"
+    },
+    {
+      "path": "assets__miraculous__tigre__kwami.png",
+      "size_bytes": 15989,
+      "sha256": "1a26cbfa4243f12bec2f2edcef442c15c50f25157ac667411589b294a306d5be"
+    },
+    {
+      "path": "assets__miraculous__tigre__symbol.png",
+      "size_bytes": 196085,
+      "sha256": "7883450b0813d823d00f477190776f8e2e3b4d147ba75538133f2bc03058032b"
+    },
+    {
+      "path": "assets__miraculous__tigre__wallpaper.jpg",
+      "size_bytes": 66872,
+      "sha256": "e7f50db19a5a4b876d316e00333459c35f0145e4bc85bbd463b1c210e8dd8c98"
+    },
+    {
+      "path": "assets__mirafriends-logo-oficial.jpg",
+      "size_bytes": 21078,
+      "sha256": "635f966856bd51430226b1c3d995ba65a3188160d01475d843a7d698331b4d36"
+    },
+    {
+      "path": "assets__pwa-192.png",
+      "size_bytes": 16880,
+      "sha256": "826a5a34e4afd7732194bf9f89a5aab151aec34a9a5a69c6d40bb15f1a758e05"
+    },
+    {
+      "path": "assets__pwa-512.png",
+      "size_bytes": 49909,
+      "sha256": "83a9878b07ac63c8a7e7c9f66e8f0780d36b3076809ec08dca51da95baab7a49"
+    },
+    {
+      "path": "assets__sigils__butterfly.png",
+      "size_bytes": 198832,
+      "sha256": "708f64492e373ce1467acf8a36837ac54d23cac836be7661ee40f10c5852bcd1"
+    },
+    {
+      "path": "big-update.css",
+      "size_bytes": 33571,
+      "sha256": "12d6bf70078c265363f8635d3a9b6745e21c748e0fbca97abaa05b11950ebfa8"
+    },
+    {
+      "path": "index.html",
+      "size_bytes": 78557,
+      "sha256": "a695e5edf9d4b933ba49851c9fd1cdbc3826cb517e60bf19d450b903572f53fb"
+    },
+    {
+      "path": "kwami-local.js",
+      "size_bytes": 21894,
+      "sha256": "12611afc9317bc74f471dc163b3b67d02df31abab9335c9b44f3d57baef03e59"
+    },
+    {
+      "path": "kwami-system.css",
+      "size_bytes": 11275,
+      "sha256": "a146464db66a998075a2e908667a9aa3763d97b1e02d99f34a84eeb08fc087f0"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "size_bytes": 660,
+      "sha256": "0730b282bcf29826edcc18f9aa57770ca75baed21f1aacad08a69bc0951fcde9"
+    },
+    {
+      "path": "mf-cloud-config.js",
+      "size_bytes": 561,
+      "sha256": "ca1f02b057c7abfc00c3331689327ba73cdba88cd6c82c7d8d4452e0f1ce5a60"
+    },
+    {
+      "path": "miraculous-themes.css",
+      "size_bytes": 22751,
+      "sha256": "b0c86162bf9bb3a6580f70dca873e21634c5031f94fe3e10daf91ce0170f640c"
+    },
+    {
+      "path": "miradm.html",
+      "size_bytes": 304,
+      "sha256": "4e9df178f0161fecdf5144bee15d8b3c29c5201309fe49643fad164e7dba8109"
+    },
+    {
+      "path": "miragames-3d.css",
+      "size_bytes": 6849,
+      "sha256": "14654e5f66f146711760d8bc66a3090ea04a20362a1fedae822f7826f0938214"
+    },
+    {
+      "path": "miragames-3d.js",
+      "size_bytes": 22663,
+      "sha256": "71fe1e2bf175544d3ea27d9a08c94a172105e8adecaf694c00643fa67754ddd1"
+    },
+    {
+      "path": "redesign.css",
+      "size_bytes": 20602,
+      "sha256": "2273c0da62cfac3bfb9cd6c7c96992015ccc3936396203c8110544683ed98016"
+    },
+    {
+      "path": "reference-interface.css",
+      "size_bytes": 21382,
+      "sha256": "15301954cefcfc6f5035911e909312a180f37dd0f700bb8d3c2a111a47bcf304"
+    },
+    {
+      "path": "revolution-5.3.css",
+      "size_bytes": 8087,
+      "sha256": "eb7dfadd49aa138d9f6692cca46301b2d72d8b6b19aa0b4084f07f0d52e65465"
+    },
+    {
+      "path": "sw.js",
+      "size_bytes": 5006,
+      "sha256": "ee17c249bfe1dd7bbcab053ba3a67a7d8ee6d901977fcea13b7374494a089935"
+    },
+    {
+      "path": "ui-enhancements.js",
+      "size_bytes": 2439,
+      "sha256": "d6ee11f38b04f12190dcefc11018f61a48100a7330b08ea3e879a64679da4567"
+    }
+  ],
+  "admin_access_flow": {
+    "gesture": "7 toques no símbolo do MiraFriends no cabeçalho",
+    "mobile_location": "Mais > Áreas da equipe",
+    "desktop_location": "Navegação lateral > Áreas da equipe",
+    "areas": [
+      "overview",
+      "users",
+      "labels",
+      "official",
+      "reports",
+      "holders",
+      "games",
+      "calls",
+      "audit"
+    ],
+    "requires_existing_staff_role": true,
+    "session_endpoint": "/api/auth/miradm/session",
+    "backend_permissions_unchanged": true
+  },
+  "games": "MiraGames 3D — seis experiências com objetivos/loops distintos e progresso local no dispositivo",
+  "split_instructions": "Extraia as três partes na mesma pasta, mesclando os arquivos; todos os membros de cada ZIP ficam diretamente na raiz."
+}

@@ -1,0 +1,8 @@
+MIRAFRIENDS REVOLUTION 4.5.0 — APP E WEB
+
+- O ZIP conserva index.html na raiz e os recursos originais necessários.
+- Importe o ZIP no AppMint como projeto web para gerar/atualizar a versão Android.
+- O mesmo frontend é responsivo para navegador de computador e Safari/iPhone.
+- Para iPhone: publique em HTTPS e use Safari > Compartilhar > Adicionar à Tela de Início.
+- A interface web não é um IPA e não substitui a publicação na App Store.
+- API existente: https://mirafriends-big-update.onrender.com (API 3.0.0). Não substituir o serviço de backend.

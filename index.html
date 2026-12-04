@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#171018">
+  <meta name="mf-build" content="5.3.1">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MiraFriends Revolution">
+  <meta property="og:description" content="Seu universo social: amizades, Miraculous, Stories, vídeos e mundos 3D.">
+  <meta property="og:image" content="assets__mirafriends-logo-oficial.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MiraFriends">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets__apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="description" content="MiraFriends — encontre pessoas, compartilhe momentos e faça amizades.">
+  <title>MiraFriends · Universo Social</title>
+  <link rel="icon" href="assets__icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="big-update.css">
+  <link rel="stylesheet" href="redesign.css">
+  <link rel="stylesheet" href="miraculous-themes.css">
+  <link rel="stylesheet" href="reference-interface.css">
+  <link rel="stylesheet" href="kwami-system.css">
+  <link rel="stylesheet" href="miragames-3d.css">
+  <link rel="stylesheet" href="revolution-5.3.css">
+</head>
+<body>
+  <section id="mf-splash" class="mf-splash" role="status" aria-label="Abrindo MiraFriends">
+    <div class="mf-splash-glow" aria-hidden="true"></div>
+    <img src="assets__mirafriends-logo-oficial.jpg" alt="MiraFriends — logo oficial" fetchpriority="high">
+    <span class="mf-splash-caption"><i></i> SEU UNIVERSO SOCIAL <i></i></span>
+    <div class="mf-splash-progress" aria-hidden="true"><span></span></div>
+  </section>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <main id="auth-screen" class="auth-screen mf-auth-revolution">
+    <div class="mf-auth-atmosphere" aria-hidden="true"><span></span><span></span><span></span><i>✦</i><i>✧</i><i>◇</i></div>
+    <section class="mf-auth-world" aria-label="Universo MiraFriends">
+      <div class="mf-auth-brand">
+        <span class="mf-brand-mark"><img src="assets__logo.svg" alt=""></span>
+        <span><strong>MiraFriends</strong><small>REVOLUTION · UNIVERSO SOCIAL</small></span>
+      </div>
+      <div class="mf-world-copy">
+        <span class="mf-overline"><i></i> UM UNIVERSO, MIL POSSIBILIDADES</span>
+        <h1>Seu próximo capítulo<br>começa <em>aqui.</em></h1>
+        <p>Encontre sua comunidade, compartilhe momentos e descubra a magia das conexões.</p>
+      </div>
+      <div class="mf-portal-art" aria-hidden="true">
+        <div class="mf-portal-ring ring-one"></div><div class="mf-portal-ring ring-two"></div><div class="mf-portal-core"></div>
+        <img src="assets__miraculous__borboleta__kwami.png" alt="">
+        <span class="mf-portal-spark spark-a">✦</span><span class="mf-portal-spark spark-b">✧</span><span class="mf-portal-spark spark-c">◇</span>
+      </div>
+      <div class="mf-world-foot"><span>✦ CONEXÕES QUE GANHAM VIDA</span><span>EST. MIRAFRIENDS</span></div>
+    </section>
+
+    <section class="mf-auth-side">
+      <div class="mf-auth-tools">
+        <button class="mf-theme-toggle mf-theme-toggle-auth" type="button" data-theme-toggle aria-label="Ativar modo claro" aria-pressed="false"><span class="mf-theme-glyph" aria-hidden="true">☼</span><span class="mf-theme-label">Modo claro</span></button>
+      </div>
+      <div class="mf-auth-card">
+        <div class="mf-auth-mobile-brand mf-auth-brand">
+          <span class="mf-brand-mark"><img src="assets__logo.svg" alt=""></span>
+          <span><strong>MiraFriends</strong><small>REVOLUTION</small></span>
+        </div>
+        <div class="mf-auth-heading">
+          <span class="mf-auth-kicker">IDENTIDADE DO PORTADOR</span>
+          <h2 id="auth-title">Seu universo está esperando.</h2>
+          <p id="auth-subtitle">Entre na sua conta para continuar.</p>
+        </div>
+        <div class="auth-switch mf-auth-switch" role="tablist" aria-label="Acesso à conta">
+          <button type="button" class="active" data-auth-mode="login" role="tab" aria-selected="true">Entrar</button>
+          <button type="button" data-auth-mode="register" role="tab" aria-selected="false">Criar conta</button>
+        </div>
+        <form id="auth-form" class="auth-form mf-auth-form" autocomplete="on">
+          <label class="field mf-auth-field">
+            <span>Usuário</span>
+            <input id="auth-username" type="text" minlength="3" maxlength="20" pattern="[A-Za-z0-9_.\-]+" autocomplete="username" placeholder="seu_usuario" required>
+            <small>De 3 a 20 caracteres · letras, números, ponto, hífen ou underline.</small>
+          </label>
+          <label class="field mf-auth-field">
+            <span>Senha</span>
+            <input id="auth-password" type="password" minlength="8" maxlength="128" autocomplete="current-password" placeholder="Sua senha" required>
+          </label>
+          <label id="auth-name-wrap" class="field mf-auth-field" hidden>
+            <span>Apelido</span>
+            <input id="auth-name" type="text" minlength="2" maxlength="30" autocomplete="nickname" placeholder="Como a comunidade vai chamar você" required>
+          </label>
+          <p id="auth-error" class="form-error mf-auth-error" role="alert"></p>
+          <button id="auth-submit" class="button-primary button-wide mf-auth-submit" type="submit">Entrar na minha conta <span>↗</span></button>
+        </form>
+        <div class="auth-backup-actions"><button id="auth-export-backup" type="button">Exportar minha conta</button><button id="auth-import-backup" type="button">Importar minha conta</button><input id="auth-backup-file" type="file" accept=".mirafriends,application/vnd.mirafriends.backup+json,application/json" hidden></div>
+        <div class="mf-auth-secure"><span class="mf-secure-icon">⌑</span><span><strong>Conexão protegida</strong><small>Seu acesso é validado pelo servidor MiraFriends.</small></span></div>
+        <div class="server-status mf-server-status" id="server-status"><span class="status-dot"></span><span id="server-status-text">Verificando conexão com o servidor...</span></div>
+        <button id="offline-games-button" class="offline-entry mf-offline-entry" type="button">✦ Explorar MiraGames offline <span>↗</span></button>
+      </div>
+      <footer class="mf-auth-footer">Um lugar para criar, compartilhar e pertencer. <span>© MIRAFRIENDS</span></footer>
+    </section>
+  </main>
+
+  <main id="miraculous-screen" class="miraculous-screen" data-picker-theme="fixed" hidden>
+    <div class="miraculous-backdrop-orb orb-a"></div><div class="miraculous-backdrop-orb orb-b"></div>
+    <section class="miraculous-picker-wrap mf-picker-revolution">
+      <header class="mf-picker-top"><div class="picker-brand"><span class="brand-symbol"><img src="assets__logo.svg" alt=""></span><span><strong>MiraFriends</strong><small>SEU SÍMBOLO. SUA HISTÓRIA.</small></span></div><span class="mf-picker-step"><i>01</i> ESCOLHA SUA JOIA</span></header>
+      <div class="mf-picker-intro"><div class="picker-heading"><span class="eyebrow-pill"><i></i> SUA JORNADA COMEÇA AGORA</span><h1>Qual será o <em>seu Miraculous?</em></h1><p>Escolha a joia que vai representar você. Cada joia tem sua própria paleta fixa. As cores seguem o símbolo escolhido; você pode personalizar seu perfil e suas decorações, não trocar a identidade do Miraculous.</p></div>
+        <aside class="mf-selected-preview" id="miraculous-selected-preview"><div class="mf-selected-art"><span></span><img id="selected-miraculous-art" src="assets__miraculous__borboleta__symbol.png" alt="Símbolo do Miraculous selecionado"></div><div class="mf-selected-copy"><small>JOIA SELECIONADA</small><strong id="selected-miraculous-title">Escolha uma joia</strong><span id="selected-miraculous-kwami">Seu Kwami está esperando.</span></div><div class="mf-selected-kwami"><img id="selected-miraculous-kwami-art" src="assets__miraculous__borboleta__kwami.png" alt="Kwami do Miraculous selecionado"></div><b>✦</b></aside>
+      </div>
+      <div class="mf-choice-label"><span>COLEÇÃO OFICIAL</span><small>19 MIRACULOUS DISPONÍVEIS · TOQUE EM UM SÍMBOLO</small></div>
+      <div class="miraculous-selector-scene" id="miraculous-selector-scene" aria-label="Arte de seleção dos Miraculous">
+        <img class="miraculous-selector-art" src="assets__miraculous-selector-wheel.jpg" alt="Arte circular de seleção dos Miraculous" fetchpriority="high">
+        <div class="miraculous-hotspots" id="miraculous-hotspots" aria-label="Escolha um dos 19 Miraculous"><button class="miraculous-hotspot" type="button" data-miraculous="joaninha" aria-label="Selecionar Miraculous Joaninha" title="Joaninha"><img alt="" loading="lazy"><span>Joaninha</span></button><button class="miraculous-hotspot" type="button" data-miraculous="gato" aria-label="Selecionar Miraculous Gato" title="Gato"><img alt="" loading="lazy"><span>Gato</span></button><button class="miraculous-hotspot" type="button" data-miraculous="raposa" aria-label="Selecionar Miraculous Raposa" title="Raposa"><img alt="" loading="lazy"><span>Raposa</span></button><button class="miraculous-hotspot" type="button" data-miraculous="tartaruga" aria-label="Selecionar Miraculous Tartaruga" title="Tartaruga"><img alt="" loading="lazy"><span>Tartaruga</span></button><button class="miraculous-hotspot" type="button" data-miraculous="abelha" aria-label="Selecionar Miraculous Abelha" title="Abelha"><img alt="" loading="lazy"><span>Abelha</span></button><button class="miraculous-hotspot" type="button" data-miraculous="borboleta" aria-label="Selecionar Miraculous Borboleta" title="Borboleta"><img alt="" loading="lazy"><span>Borboleta</span></button><button class="miraculous-hotspot" type="button" data-miraculous="pavao" aria-label="Selecionar Miraculous Pavao" title="Pavao"><img alt="" loading="lazy"><span>Pavao</span></button><button class="miraculous-hotspot" type="button" data-miraculous="serpente" aria-label="Selecionar Miraculous Serpente" title="Serpente"><img alt="" loading="lazy"><span>Serpente</span></button><button class="miraculous-hotspot" type="button" data-miraculous="dragao" aria-label="Selecionar Miraculous Dragao" title="Dragao"><img alt="" loading="lazy"><span>Dragao</span></button><button class="miraculous-hotspot" type="button" data-miraculous="cavalo" aria-label="Selecionar Miraculous Cavalo" title="Cavalo"><img alt="" loading="lazy"><span>Cavalo</span></button><button class="miraculous-hotspot" type="button" data-miraculous="coelho" aria-label="Selecionar Miraculous Coelho" title="Coelho"><img alt="" loading="lazy"><span>Coelho</span></button><button class="miraculous-hotspot" type="button" data-miraculous="rato" aria-label="Selecionar Miraculous Rato" title="Rato"><img alt="" loading="lazy"><span>Rato</span></button><button class="miraculous-hotspot" type="button" data-miraculous="boi" aria-label="Selecionar Miraculous Boi" title="Boi"><img alt="" loading="lazy"><span>Boi</span></button><button class="miraculous-hotspot" type="button" data-miraculous="tigre" aria-label="Selecionar Miraculous Tigre" title="Tigre"><img alt="" loading="lazy"><span>Tigre</span></button><button class="miraculous-hotspot" type="button" data-miraculous="porco" aria-label="Selecionar Miraculous Porco" title="Porco"><img alt="" loading="lazy"><span>Porco</span></button><button class="miraculous-hotspot" type="button" data-miraculous="cao" aria-label="Selecionar Miraculous Cao" title="Cao"><img alt="" loading="lazy"><span>Cao</span></button><button class="miraculous-hotspot" type="button" data-miraculous="galo" aria-label="Selecionar Miraculous Galo" title="Galo"><img alt="" loading="lazy"><span>Galo</span></button><button class="miraculous-hotspot" type="button" data-miraculous="cabra" aria-label="Selecionar Miraculous Cabra" title="Cabra"><img alt="" loading="lazy"><span>Cabra</span></button><button class="miraculous-hotspot" type="button" data-miraculous="macaco" aria-label="Selecionar Miraculous Macaco" title="Macaco"><img alt="" loading="lazy"><span>Macaco</span></button></div>
+      </div>
+      <details class="miraculous-accessible-list"><summary>Ver lista completa e nomes dos 19 Miraculous</summary>
+      <div class="miraculous-grid" id="miraculous-grid" aria-label="Escolha seu Miraculous">
+        <button class="miraculous-option jewel-ladybug" type="button" data-miraculous="joaninha"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Joaninha</strong><small>Criação · sorte</small></button>
+        <button class="miraculous-option jewel-cat" type="button" data-miraculous="gato"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Gato</strong><small>Destruição · renascimento</small></button>
+        <button class="miraculous-option jewel-fox" type="button" data-miraculous="raposa"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Raposa</strong><small>Ilusão · astúcia</small></button>
+        <button class="miraculous-option jewel-turtle" type="button" data-miraculous="tartaruga"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Tartaruga</strong><small>Proteção · defesa</small></button>
+        <button class="miraculous-option jewel-bee" type="button" data-miraculous="abelha"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Abelha</strong><small>Imobilização · precisão</small></button>
+        <button class="miraculous-option jewel-butterfly" type="button" data-miraculous="borboleta"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Borboleta</strong><small>Emoção · conexão</small></button>
+        <button class="miraculous-option jewel-peacock" type="button" data-miraculous="pavao"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Pavão</strong><small>Criação · sentimentos</small></button>
+        <button class="miraculous-option jewel-snake" type="button" data-miraculous="serpente"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Serpente</strong><small>Segunda chance · tempo</small></button>
+        <button class="miraculous-option jewel-dragon" type="button" data-miraculous="dragao"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Dragão</strong><small>Transformação · elementos</small></button>
+        <button class="miraculous-option jewel-horse" type="button" data-miraculous="cavalo"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Cavalo</strong><small>Viagem · espaço</small></button>
+        <button class="miraculous-option jewel-rabbit" type="button" data-miraculous="coelho"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Coelho</strong><small>Tempo · caminhos</small></button>
+        <button class="miraculous-option jewel-mouse" type="button" data-miraculous="rato"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Rato</strong><small>Multiplicação · união</small></button>
+        <button class="miraculous-option jewel-ox" type="button" data-miraculous="boi"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Boi</strong><small>Resistência · firmeza</small></button>
+        <button class="miraculous-option jewel-tiger" type="button" data-miraculous="tigre"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Tigre</strong><small>Força · impacto</small></button>
+        <button class="miraculous-option jewel-pig" type="button" data-miraculous="porco"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Porco</strong><small>Alegria · desejo</small></button>
+        <button class="miraculous-option jewel-dog" type="button" data-miraculous="cao"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Cão</strong><small>Rastreamento · lealdade</small></button>
+        <button class="miraculous-option jewel-rooster" type="button" data-miraculous="galo"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Galo</strong><small>Talento · escolha</small></button>
+        <button class="miraculous-option jewel-goat" type="button" data-miraculous="cabra"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Cabra</strong><small>Criação · imaginação</small></button>
+        <button class="miraculous-option jewel-monkey" type="button" data-miraculous="macaco"><span class="jewel-art"><img class="jewel-symbol" alt="Símbolo do Miraculous"><img class="jewel-kwami-mini" alt=""></span><strong>Macaco</strong><small>Interrupção · surpresa</small></button>
+      </div>
+      </details>
+      <p id="miraculous-error" class="form-error" role="alert"></p>
+      <div class="picker-footer mf-picker-footer"><span><b>✦</b> Sua escolha fica salva na conta e pode ser alterada depois.</span><div><button id="cancel-miraculous" class="soft-button" type="button" hidden>Voltar</button><button id="confirm-miraculous" class="button-primary" type="button" disabled>Confirmar Miraculous <span>↗</span></button></div></div>
+      <section id="picker-custom-miraculous" class="picker-custom-miraculous" hidden><button id="picker-custom-toggle" class="soft-button" type="button">＋ Criar Miraculous personalizado</button><form id="picker-custom-form" class="custom-miraculous-form" hidden><strong>Crie uma joia personalizada</strong><p>Os 19 Miraculous oficiais continuam disponíveis para todos. Esta opção é extra e não substitui nem bloqueia portadores existentes.</p><div class="custom-mira-fields"><label>Nome<input name="name" maxlength="50" minlength="3" required></label><label>Nome do Kwami<input name="kwami_name" maxlength="40"></label><label>Símbolo<input name="sigil" maxlength="12" value="✧" required></label><input name="accent_color" type="hidden" value="#9154dd"></div><button class="button-primary" type="submit">Criar e continuar</button><p id="picker-custom-error" class="form-error"></p></form></section>
+    </section>
+  </main>
+
+  <div id="app-shell" class="app-shell" hidden><div id="official-session-banner" class="official-session-banner" hidden><strong>Modo conta oficial</strong><span>Interações publicadas como perfil oficial.</span><button id="official-session-exit" type="button">Voltar à minha conta</button></div>
+    <header class="topbar">
+      <a class="brand-lockup" href="#inicio" data-nav="home" aria-label="MiraFriends início">
+        <span class="brand-symbol" data-secret-admin-trigger><img src="assets__logo.svg" alt=""></span>
+        <span><strong>MiraFriends</strong><small>SEU UNIVERSO SOCIAL</small></span>
+      </a>
+      <form id="top-search-form" class="top-search">
+        <span>⌕</span><input id="top-search-input" type="search" placeholder="Buscar pessoas..." aria-label="Buscar pessoas" autocomplete="off">
+        <kbd>↵</kbd>
+      </form>
+      <div class="topbar-actions">
+        <span class="online-badge"><i></i><span>ONLINE</span></span>
+        <button class="icon-button notification-trigger" id="open-notifications" type="button" aria-label="Notificações">♧<b id="notification-count" hidden>0</b></button>
+        <button class="mf-theme-toggle mf-theme-toggle-app" type="button" data-theme-toggle aria-label="Ativar modo claro" aria-pressed="false" title="Alternar tema"><span class="mf-theme-glyph" aria-hidden="true">☼</span></button>
+        <button class="top-avatar" id="top-avatar" type="button" aria-label="Abrir meu perfil"><span id="top-avatar-letter">M</span></button>
+      </div>
+    </header>
+
+
+    <div class="app-layout">
+      <aside class="sidebar sidebar-left">
+        <div class="sidebar-user-card">
+          <div class="sidebar-user-glow"></div>
+          <div class="profile-avatar avatar-large" id="sidebar-avatar"><span id="sidebar-avatar-letter">M</span></div>
+          <strong id="sidebar-username">Meu perfil</strong>
+          <small id="sidebar-handle">@portador</small>
+          <button class="profile-shortcut" type="button" data-nav="profile">Ver meu perfil <span>↗</span></button>
+        </div>
+
+        <section class="sigil-cabinet" aria-label="Símbolos dos 19 Miraculous">
+          <div class="sigil-cabinet-head"><span>CONSTELAÇÃO</span><small>19 SIGILOS</small></div>
+          <div class="sigil-cabinet-grid">
+            <span class="sigil-token" title="Miraculous Joaninha"><img src="assets__miraculous__joaninha__symbol.png" alt="Símbolo do Miraculous Joaninha" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Gato"><img src="assets__miraculous__gato__symbol.png" alt="Símbolo do Miraculous Gato" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Raposa"><img src="assets__miraculous__raposa__symbol.png" alt="Símbolo do Miraculous Raposa" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Tartaruga"><img src="assets__miraculous__tartaruga__symbol.png" alt="Símbolo do Miraculous Tartaruga" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Abelha"><img src="assets__miraculous__abelha__symbol.png" alt="Símbolo do Miraculous Abelha" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Borboleta"><img src="assets__miraculous__borboleta__symbol.png" alt="Símbolo do Miraculous Borboleta" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Pavão"><img src="assets__miraculous__pavao__symbol.png" alt="Símbolo do Miraculous Pavão" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Serpente"><img src="assets__miraculous__serpente__symbol.png" alt="Símbolo do Miraculous Serpente" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Dragão"><img src="assets__miraculous__dragao__symbol.png" alt="Símbolo do Miraculous Dragão" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Cavalo"><img src="assets__miraculous__cavalo__symbol.png" alt="Símbolo do Miraculous Cavalo" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Coelho"><img src="assets__miraculous__coelho__symbol.png" alt="Símbolo do Miraculous Coelho" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Rato"><img src="assets__miraculous__rato__symbol.png" alt="Símbolo do Miraculous Rato" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Boi"><img src="assets__miraculous__boi__symbol.png" alt="Símbolo do Miraculous Boi" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Tigre"><img src="assets__miraculous__tigre__symbol.png" alt="Símbolo do Miraculous Tigre" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Porco"><img src="assets__miraculous__porco__symbol.png" alt="Símbolo do Miraculous Porco" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Cão"><img src="assets__miraculous__cao__symbol.png" alt="Símbolo do Miraculous Cão" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Galo"><img src="assets__miraculous__galo__symbol.png" alt="Símbolo do Miraculous Galo" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Cabra"><img src="assets__miraculous__cabra__symbol.png" alt="Símbolo do Miraculous Cabra" loading="lazy"></span>
+            <span class="sigil-token" title="Miraculous Macaco"><img src="assets__miraculous__macaco__symbol.png" alt="Símbolo do Miraculous Macaco" loading="lazy"></span>
+          </div>
+          <div class="sigil-cabinet-foot"><i></i> ARQUIVO MIRACULOUS</div>
+        </section>
+        <nav class="main-nav" aria-label="Navegação principal">
+          <span class="nav-label">MENU</span>
+          <button class="nav-link active" type="button" data-nav="home"><span class="nav-icon">⌂</span><span>Início</span></button>
+          <button class="nav-link" type="button" data-nav="explore"><span class="nav-icon">⌕</span><span>Explorar</span></button>
+          <button class="nav-link" type="button" data-nav="messages"><span class="nav-icon">◇</span><span>Mensagens</span><b id="message-count" hidden>0</b></button>
+          <button class="nav-link" type="button" data-nav="friends"><span class="nav-icon">♡</span><span>Amigos</span></button>
+          <button class="nav-link" type="button" data-nav="companion"><span class="nav-icon">✧</span><span>Meu Kwami</span></button>
+          <button class="nav-link" type="button" data-nav="curiosidades"><span class="nav-icon">⌬</span><span>Curiosidades</span></button>
+          <button class="nav-link" type="button" data-nav="games"><span class="nav-icon">▧</span><span>MiraGames</span></button>
+          <button class="nav-link" type="button" data-nav="notifications"><span class="nav-icon">♧</span><span>Notificações</span></button>
+          <button class="nav-link" type="button" data-nav="stories"><span class="nav-icon">◌</span><span>MiraStorys</span></button>
+          <button class="nav-link" type="button" data-nav="videos"><span class="nav-icon">▶</span><span>MiraVídeos</span></button>
+          <button class="nav-link" type="button" data-nav="events"><span class="nav-icon">⌖</span><span>MiraEventos</span></button>
+          <button class="nav-link" type="button" data-nav="profile"><span class="nav-icon">◎</span><span>Meu perfil</span></button>
+          <div id="miradm-admin-sidebar-options" class="miradm-admin-sidebar-options" hidden aria-label="Áreas administrativas">
+            <span class="nav-label">ÁREAS DA EQUIPE</span>
+            <button class="nav-link" type="button" data-open-miradm-tab="overview"><span class="nav-icon">◈</span><span>Visão geral</span></button>
+            <button class="nav-link" type="button" data-open-miradm-tab="users"><span class="nav-icon">♙</span><span>Usuários</span></button>
+            <button class="nav-link" type="button" data-open-miradm-tab="labels"><span class="nav-icon">✧</span><span>Etiquetas</span></button>
+            <button class="nav-link" type="button" data-open-miradm-tab="official"><span class="nav-icon">✦</span><span>Contas oficiais</span></button>
+            <button class="nav-link" type="button" data-open-miradm-tab="mirax"><span class="nav-icon">✧</span><span>Configurar Mirax</span></button>
+            <button class="nav-link" type="button" data-open-miradm-tab="reports"><span class="nav-icon">⚑</span><span>Denúncias</span></button>
+            <button class="nav-link" type="button" data-open-miradm-tab="holders"><span class="nav-icon">✧</span><span>Miraculous</span></button>
+            <button class="nav-link" type="button" data-open-miradm-tab="games"><span class="nav-icon">▧</span><span>MiraGames</span></button>
+            <button class="nav-link" type="button" data-open-miradm-tab="calls"><span class="nav-icon">◉</span><span>Chamadas</span></button>
+            <button class="nav-link" type="button" data-open-miradm-tab="audit"><span class="nav-icon">⌁</span><span>Auditoria</span></button>
+          </div>
+        </nav>
+        <div class="sidebar-note">
+          <span class="note-spark">✦</span>
+          <strong>Seu espaço, suas histórias.</strong>
+          <p>Uma comunidade para encontrar sua turma e compartilhar o que faz você ser único.</p>
+        </div>
+        <button id="logout-button" class="logout-button" type="button"><span>↪</span> Sair da conta</button>
+      </aside>
+
+      <main class="content-area">
+        <section class="view active" id="view-home" aria-labelledby="home-title">
+          <div class="welcome-banner">
+            <div class="welcome-copy"><span class="welcome-kicker">✦ QUE BOM TER VOCÊ AQUI</span><span class="welcome-miraculous" id="welcome-miraculous">SUA JOIA MIRACULOUS</span><h1 id="home-title">Seu mundo fica mais incrível <em>quando é compartilhado.</em></h1><p>Veja o que está acontecendo na comunidade MiraFriends.</p></div>
+            <div class="welcome-emblem"><div class="emblem-ring"></div><img src="assets__sigils__butterfly.png" alt=""></div>
+            <span class="banner-decoration decor-a">✧</span><span class="banner-decoration decor-b">✦</span>
+          </div>
+          <div class="feed-grid">
+            <div class="feed-main">
+              <section class="story-rail-card"><div class="section-title-row"><div><span class="section-kicker">MIRASTORYS</span><h2>Momentos recentes</h2></div><button class="soft-button" type="button" data-nav="stories">Abrir Storys ↗</button></div><div id="home-story-rail" class="story-rail"><div class="story-rail-empty">Os Stories da comunidade aparecerão aqui.</div></div></section>
+              <div class="home-shortcuts"><button type="button" data-nav="videos"><span>▶</span><strong>MiraVídeos</strong><small>Explore vídeos</small></button><button type="button" data-nav="events"><span>⌖</span><strong>MiraEventos</strong><small>Encontre eventos</small></button><button type="button" data-nav="stories"><span>◌</span><strong>Publicar Story</strong><small>Compartilhe um momento</small></button></div>
+              <section class="creator-entry-card"><div><span class="section-kicker">CRIE ALGO NOVO</span><h2>Compartilhe seu próximo momento</h2><p>Use a câmera do MiraFriends ou escolha uma mídia da galeria.</p></div><button type="button" class="button-primary" data-open-creator>＋ Criar publicação</button></section>
+              <div class="section-title-row"><div><span class="section-kicker">O QUE ESTÁ ROLANDO</span><h2>Feed da comunidade</h2></div><button class="soft-button" id="refresh-feed" type="button">↻ Atualizar</button></div>
+              <div id="feed-list" class="feed-list"><div class="loading-card"><span class="loader"></span> Carregando publicações do servidor...</div></div>
+            </div>
+            <aside class="feed-aside">
+              <section class="side-card suggestions-card"><div class="side-card-heading"><div><span class="section-kicker">NOVAS CONEXÕES</span><h3>Pessoas para conhecer</h3></div><span class="side-heading-icon">✧</span></div><div id="suggestions-list" class="suggestions-list"><p class="muted-copy">Buscando pessoas...</p></div><button type="button" class="side-link" data-nav="explore">Descobrir mais pessoas <span>↗</span></button></section>
+              <section class="side-card community-card"><span class="community-orbit">✦</span><span class="section-kicker">MIRAFRIENDS</span><h3>Conexões que viram histórias.</h3><p>Encontre pessoas, siga novos perfis e participe de uma comunidade construída por todos.</p><button class="text-link" type="button" data-nav="explore">Explorar comunidade ↗</button></section>
+              <p class="copyright-note">MiraFriends · Um universo de conexões.<br>Todos os direitos reservados.</p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view" id="view-explore" aria-labelledby="explore-title">
+          <div class="page-intro"><span class="section-kicker">ENCONTRE SUA TURMA</span><h1 id="explore-title">Explore a comunidade</h1><p>Pesquise pessoas, conheça novos perfis e comece uma amizade.</p></div>
+          <form id="people-search-form" class="large-search"><span>⌕</span><input id="people-search-input" type="search" minlength="2" placeholder="Digite um nome para pesquisar..." autocomplete="off"><button class="button-primary" type="submit">Buscar</button></form>
+          <div class="section-title-row"><div><span class="section-kicker">PESSOAS</span><h2 id="explore-results-title">Sugestões para você</h2></div></div>
+          <div id="people-results" class="people-grid"><div class="loading-card"><span class="loader"></span> Carregando...</div></div>
+          <section class="holders-directory"><div class="section-title-row"><div><span class="section-kicker">MAPA DE PORTADORES</span><h2>Grade dos 19 Miraculous</h2><p>Cada joia pode ter milhares de portadores, sem limite global. Toque no símbolo para selecionar a joia e ver todas as contas vinculadas. A quantidade de portadores não tem limite global. Chamadas em grupo são um recurso separado e podem ter limites práticos de rede e desempenho.</p></div><button class="soft-button" id="refresh-holders" type="button">↻ Atualizar</button></div><div class="holder-call-toolbar call-mode-toolbar"><span>Tipo de chamada:</span><button class="soft-button active" id="call-mode-voice" type="button" aria-pressed="true">☎ Voz</button><button class="soft-button" id="call-mode-video" type="button" aria-pressed="false">▣ Vídeo</button><button class="soft-button" id="call-selected-miraculous" type="button" disabled>◉ Chamar selecionados (0)</button><button class="button-primary" id="call-all-miraculous" type="button">✦ Chamar portadores da seleção</button><button class="soft-button" id="create-custom-miraculous" type="button">＋ Criar Miraculous personalizado</button></div><section class="team-manager-card" aria-label="Minhas equipes"><div class="section-title-row"><div><span class="section-kicker">EQUIPES DE PORTADORES</span><h2>Selecionar Equipe</h2><p>Escolha primeiro o símbolo de um Miraculous na grade e depois adicione um dos portadores daquela joia.</p></div><button id="create-team-button" class="button-primary" type="button">＋ Criar equipe</button></div><div class="team-manager-toolbar"><label>Equipe ativa<select id="mf-team-select"><option value="">Carregando equipes…</option></select></label><span id="team-selection-hint">Nenhum símbolo selecionado.</span></div><div id="mf-teams-list" class="team-members-list"><p class="muted-copy">Carregando suas equipes…</p></div></section><div id="holder-grid" class="holder-grid"><div class="loading-card">Carregando portadores...</div></div><form id="custom-miraculous-form" class="custom-miraculous-form" hidden><strong>Forjar um Miraculous personalizado</strong><p>Joias personalizadas são opcionais. Os Miraculous oficiais aceitam vários portadores e não ficam bloqueados quando outra conta escolhe a mesma joia.</p><div class="custom-mira-fields"><label>Nome<input name="name" maxlength="50" minlength="3" required placeholder="Nome do Miraculous"></label><label>Nome do Kwami<input name="kwami_name" maxlength="40" placeholder="Nome do Kwami"></label><label>Símbolo curto<input name="sigil" maxlength="12" value="✧" required></label><input name="accent_color" type="hidden" value="#9154dd"></div><div class="holder-call-toolbar"><button class="button-primary" type="submit">Criar e vincular</button><button class="soft-button" id="cancel-custom-miraculous" type="button">Cancelar</button></div><p id="custom-miraculous-error" class="form-error"></p></form></section>
+        </section>
+
+        <section class="view" id="view-stories" aria-labelledby="stories-title">
+          <div class="page-intro"><span class="section-kicker">MOMENTOS QUE PASSAM, MEMÓRIAS QUE FICAM</span><h1 id="stories-title">MiraStorys</h1><p>Publique uma foto ou vídeo. Os Stories expiram conforme o tempo configurado.</p></div>
+          <section class="story-compose-card"><form id="story-form" class="media-publish-form"><label class="field"><span>Foto ou vídeo</span><input id="story-file" type="file" accept="image/png,image/jpeg,image/webp,video/mp4,video/webm" required><small>Arquivo de até 16 MB. A mídia será enviada ao servidor MiraFriends.</small></label><label class="field"><span>Legenda</span><input id="story-caption" maxlength="500" placeholder="Conte o contexto deste momento..."></label><div class="media-form-options"><label>Privacidade<select id="story-visibility"><option value="public">Público</option><option value="followers">Seguidores</option><option value="private">Somente eu</option></select></label><span class="muted-copy">O Story expira automaticamente em 24 horas.</span></div><p id="story-error" class="form-error"></p><button class="button-primary" type="submit">Publicar Story ↗</button></form><div class="story-upload-preview" id="story-preview"><span>◌</span><p>A prévia da sua mídia aparecerá aqui.</p></div></section>
+          <div class="section-title-row"><div><span class="section-kicker">ATIVOS AGORA</span><h2>Stories da comunidade</h2></div><button class="soft-button" id="refresh-stories" type="button">↻ Atualizar</button></div><div id="story-list" class="story-grid"><div class="loading-card">Carregando Stories...</div></div>
+        </section>
+
+        <section class="view" id="view-videos" aria-labelledby="videos-title">
+          <div class="page-intro"><span class="section-kicker">MIRAVÍDEOS</span><h1 id="videos-title">Vídeos da comunidade</h1><p>Descubra criadores, assista e compartilhe vídeos publicados na rede.</p></div>
+          <section class="video-compose-card"><form id="video-form" class="media-publish-form"><label class="field"><span>Arquivo de vídeo</span><input id="video-file" type="file" accept="video/mp4,video/webm" required><small>Máximo de 16 MB por arquivo. Vídeos usam o armazenamento de mídia da API 3.0.0.</small></label><label class="field"><span>Legenda</span><textarea id="video-caption" rows="2" maxlength="5000" placeholder="Descreva seu vídeo..."></textarea></label><label>Privacidade<select id="video-visibility"><option value="public">Público</option><option value="followers">Seguidores</option><option value="private">Somente eu</option></select></label><p id="video-error" class="form-error"></p><button class="button-primary" type="submit">Publicar vídeo ↗</button></form></section>
+          <div class="section-title-row"><div><span class="section-kicker">REPRODUÇÃO</span><h2>Feed de vídeos</h2></div><button class="soft-button" id="refresh-videos" type="button">↻ Atualizar</button></div><div id="video-feed" class="feed-list video-feed"><div class="loading-card">Carregando vídeos...</div></div>
+        </section>
+
+        <section class="view" id="view-events" aria-labelledby="events-title">
+          <div class="page-intro"><span class="section-kicker">ENCONTROS DA COMUNIDADE</span><h1 id="events-title">MiraEventos</h1><p>Crie encontros e acompanhe a participação de outros portadores.</p></div>
+          <section class="event-compose-card"><div class="section-title-row"><div><span class="section-kicker">NOVO ENCONTRO</span><h2>Organizar um evento</h2></div></div><form id="event-form" class="event-form"><label class="field"><span>Título</span><input id="event-title" maxlength="120" required placeholder="Nome do evento"></label><label class="field"><span>Descrição</span><textarea id="event-description" maxlength="2000" rows="3" placeholder="Explique o que vai acontecer..."></textarea></label><div class="media-form-options"><label>Início<input id="event-start" type="datetime-local"></label><label>Término<input id="event-end" type="datetime-local"></label></div><label>Visibilidade<select id="event-visibility"><option value="public">Público</option></select><small>Eventos aparecem na agenda pública do ecossistema.</small></label><p id="event-error" class="form-error"></p><button class="button-primary" type="submit">Criar evento ↗</button></form></section>
+          <div class="section-title-row"><div><span class="section-kicker">AGENDA</span><h2>Próximos eventos</h2></div><button class="soft-button" id="refresh-events" type="button">↻ Atualizar</button></div><div id="event-list" class="event-grid"><div class="loading-card">Carregando eventos...</div></div>
+        </section>
+
+        <section class="view" id="view-friends" aria-labelledby="friends-title">
+          <div class="page-intro"><span class="section-kicker">SEU CÍRCULO DE CONFIANÇA</span><h1 id="friends-title">Amigos</h1><p>As mensagens privadas ficam disponíveis somente entre contas que aceitaram a amizade.</p></div>
+          <section class="profile-edit-card"><div class="section-title-row"><div><span class="section-kicker">NOVAS CONEXÕES</span><h2>Solicitações recebidas</h2></div><button class="soft-button" id="refresh-friend-requests" type="button">↻ Atualizar</button></div><div id="friend-requests-list" class="notifications-list"><p class="muted-copy">Carregando solicitações...</p></div></section>
+          <section class="profile-edit-card"><div class="section-title-row"><div><span class="section-kicker">AMIZADES ACEITAS</span><h2>Seus amigos</h2></div><button class="soft-button" id="refresh-friends" type="button">↻ Atualizar</button></div><div id="friends-list" class="people-grid"><p class="muted-copy">Carregando amigos...</p></div></section>
+        </section>
+
+        <section class="view" id="view-messages" aria-labelledby="messages-title">
+          <div class="page-intro"><span class="section-kicker">CONVERSAS PRIVADAS</span><h1 id="messages-title">Mensagens</h1><p>Suas conversas são armazenadas e entregues pelo servidor MiraFriends.</p></div>
+          <div class="messages-layout">
+            <aside class="conversation-panel"><div class="conversation-panel-head"><div><span class="section-kicker">SUA CAIXA DE ENTRADA</span><h2>Conversas</h2></div><button class="icon-button" id="refresh-conversations" type="button" aria-label="Atualizar conversas">↻</button></div><div id="conversation-list" class="conversation-list"><div class="empty-state">Suas conversas aparecerão aqui.</div></div></aside>
+            <section class="chat-panel" id="chat-panel"><div class="chat-empty"><span class="chat-empty-symbol">◇</span><h2>Escolha uma conversa</h2><p>Selecione uma pessoa na lista para começar a conversar.</p><button class="button-primary" type="button" data-nav="explore">Encontrar pessoas <span>↗</span></button></div></section>
+          </div>
+        </section>
+
+        <section class="view" id="view-companion" aria-labelledby="companion-title">
+          <div class="page-intro"><span class="section-kicker">SEU COMPANHEIRO DIGITAL</span><h1 id="companion-title">Meu Kwami</h1><p>Converse, invente missões e peça ideias ao companheiro ligado ao seu Miraculous.</p></div>
+          <section class="kwami-stage"><div class="kwami-orbit"><span id="kwami-stage-custom-sigil" class="kwami-custom-sigil" hidden></span><img id="kwami-companion-image" class="kwami-companion-image" src="assets__miraculous__borboleta__kwami.png" alt="Kwami companheiro"><i></i><i></i><i></i></div><div><span class="section-kicker" id="kwami-jewel-label">COMPANHEIRO DO SEU MIRACULOUS</span><h2 id="kwami-name-title">Seu Kwami</h2><p id="kwami-mode-label">IA online com reserva offline</p><p id="kwami-spontaneous-note" class="kwami-spontaneous-note" aria-live="polite"></p></div></section>
+
+          <section class="kwami-care-card" id="kwami-care-card" aria-labelledby="kwami-care-title">
+            <div class="kwami-care-heading"><div><span class="section-kicker">CUIDADO DO SEU COMPANHEIRO</span><h3 id="kwami-care-title">O nascimento do seu Kwami</h3><p id="kwami-care-description">Marque sua presença por três dias para o ovo despertar.</p></div><span class="kwami-care-stage-badge" id="kwami-care-stage">OVO MÁGICO</span></div>
+            <div class="kwami-care-body"><div class="kwami-egg-wrap" id="kwami-egg-wrap"><img id="kwami-egg-symbol" src="assets__miraculous__borboleta__symbol.png" alt="Símbolo do Miraculous no ovo"><span></span></div><div class="kwami-care-details"><div class="kwami-care-progress"><span id="kwami-attendance-label">0 de 3 presenças</span><strong id="kwami-attendance-count">0/3</strong></div><div class="kwami-care-progress-track"><span id="kwami-attendance-progress" style="width:0%"></span></div><p id="kwami-care-status" role="status">Entre no MiraFriends e marque sua presença hoje.</p><button id="kwami-check-in" class="button-primary" type="button">✦ Marcar presença</button></div></div>
+            <div class="kwami-feed-area" id="kwami-feed-area" hidden><div class="kwami-food-art"><img id="kwami-food-image" src="assets__kwami__food__borboleta.png" alt="Comida do Kwami na cor do Miraculous"></div><div><strong>Hora de alimentar!</strong><p id="kwami-feed-status">Seu Kwami precisa de carinho a cada dois dias.</p><button id="kwami-feed-button" class="soft-button" type="button">♡ Alimentar meu Kwami</button></div></div>
+          </section>
+          <section id="kwami-hatch-overlay" class="kwami-hatch-overlay" role="dialog" aria-modal="true" aria-labelledby="kwami-hatch-title" hidden><div class="kwami-hatch-backdrop"></div><div class="kwami-hatch-content"><span class="section-kicker">UMA NOVA VIDA COMEÇA</span><div class="kwami-hatch-stage"><img id="kwami-hatch-symbol" src="assets__miraculous__borboleta__symbol.png" alt="Símbolo do Miraculous"><img id="kwami-hatch-image" src="assets__miraculous__borboleta__kwami.png" alt="Seu Kwami nasceu"></div><h2 id="kwami-hatch-title">Seu Kwami nasceu!</h2><p id="kwami-hatch-copy">Agora vocês começam uma nova aventura juntos.</p><button type="button" class="button-primary" data-close-kwami-hatch>Conhecer meu Kwami ✦</button></div></section>
+          <section id="mirax-pre-hatch-card" class="mirax-pre-hatch-card" hidden><div class="mirax-pre-hatch-head"><span class="mirax-avatar">✦</span><div><span class="section-kicker">INTELIGÊNCIA OFICIAL MIRAFRIENDS</span><h3>Converse com <span>Mirax</span></h3><p>Seu Kwami ainda está no ovo. Até o nascimento, Mirax é seu contato oficial.</p></div><button type="button" class="soft-button" data-open-mirax>Ver perfil</button></div><div id="mirax-chat-history" class="mirax-chat-history"><p class="muted-copy">Carregando a conversa com Mirax…</p></div><form id="mirax-chat-form" class="mirax-chat-form"><input id="mirax-chat-input" maxlength="1000" placeholder="Fale com Mirax…" autocomplete="off" required><button class="button-primary" type="submit">Enviar ↗</button></form></section>
+          <section class="kwami-chat-card"><div class="kwami-local-toolbar"><span class="kwami-local-badge"><i></i> MOTOR LOCAL · OFFLINE</span><button id="kwami-memory-toggle" class="soft-button" type="button">Memória e preferências</button></div><div id="kwami-chat-list" class="kwami-chat-list"><div class="empty-state">Carregando sua conversa...</div></div><form id="kwami-chat-form" class="kwami-chat-form"><input id="kwami-chat-input" maxlength="1000" placeholder="Converse com seu Kwami..." autocomplete="off" required><button class="button-primary" type="submit">Enviar ↗</button></form><section id="kwami-memory-panel" class="kwami-memory-panel" hidden><div class="section-title-row"><div><span class="section-kicker">ARMAZENAMENTO NESTE APARELHO</span><h3>Memória do companheiro</h3></div><button id="kwami-memory-close" class="soft-button" type="button">Fechar</button></div><form id="kwami-memory-form"><label class="field"><span>Como prefere ser chamado?</span><input id="kwami-memory-name" maxlength="24" placeholder="Nome ou apelido"></label><label class="field"><span>Preferências compartilhadas</span><textarea id="kwami-memory-preferences" rows="3" placeholder="Separe por vírgulas"></textarea></label><label class="field"><span>Frequência de comentários espontâneos</span><select id="kwami-spontaneous"><option value="off">Desativados</option><option value="low">Baixa</option><option value="normal">Moderada</option></select></label><div class="kwami-memory-actions"><button class="button-primary" type="submit">Salvar memória</button><button id="kwami-memory-export" class="soft-button" type="button">Exportar</button><button id="kwami-memory-clear" class="soft-button danger" type="button">Apagar memória</button></div><small>A memória fica no armazenamento local deste dispositivo. Senhas, tokens, documentos, contatos e dados financeiros não são guardados. Você pode editar, exportar ou apagar.</small><p id="kwami-memory-status" class="muted-copy" role="status"></p></form></section></section>
+        </section>
+
+        <section class="view" id="view-curiosidades" aria-labelledby="curiosidades-title">
+          <div class="page-intro"><span class="section-kicker">CENTRAL DE CONHECIMENTO</span><h1 id="curiosidades-title">Curiosidades</h1><p>Descubra como os recursos existentes do MiraFriends funcionam e como usar cada sistema.</p></div>
+          <div class="curiosities-grid">
+            <article class="curiosity-card"><span>🪬</span><h2>Guardião das Publicações</h2><p>O servidor verifica publicações públicas para bloquear alguns dados pessoais, spam repetitivo e ameaças. A proteção não é aplicada às mensagens privadas.</p><small>Proteção real no backend · filtro básico, não substitui moderação humana.</small></article>
+            <article class="curiosity-card"><span>✦</span><h2>Os 19 Miraculous</h2><p>A grade oficial é compartilhada: muitas contas podem escolher a mesma joia. Cada conta mantém sua própria associação e a comunidade pode consultar todos os portadores.</p><small>Associações sincronizadas com o servidor MiraFriends.</small></article>
+            <article class="curiosity-card"><span>🧚</span><h2>Companheiro Kwami</h2><p>Com IA configurável no servidor, cada Kwami responde com sua personalidade e contexto recente. Sem conexão ou sem chave de IA, o modo local continua disponível. A memória de preferências permanece editável no aparelho.</p><small>Memória local · sem chamadas à API para gerar respostas.</small></article>
+            <article class="curiosity-card"><span>⌘</span><h2>MiraGames 3D</h2><p>Seis experiências 3D próprias com mundos exploráveis, controles por toque e progresso local.</p><small>Os mundos são abertos dentro do MiraFriends, sem instalar outro aplicativo.</small></article>
+            <article class="curiosity-card"><span>♧</span><h2>Notificações</h2><p>Atividade social é registrada no banco. Notificações push em segundo plano dependem de VAPID, HTTPS, service worker e suporte do navegador ou WebView.</p><small>O aplicativo informa quando a configuração push não está ativa.</small></article>
+            <article class="curiosity-card"><span>◉</span><h2>Chamadas Miraculous</h2><p>O servidor gerencia convites, participantes e sinalização WebRTC por símbolo. A mídia de áudio requer permissão do microfone e conectividade entre aparelhos.</p><small>Áudio pode depender de um servidor TURN para redes restritas.</small></article>
+          </div>
+          <section class="curiosity-status-card"><div><span class="section-kicker">STATUS DO ECOSSISTEMA</span><h2>Conexão com o BIG UPDATE</h2><p id="curiosities-server-status">Verificando ambiente...</p></div><button class="soft-button" id="refresh-curiosities-status" type="button">↻ Verificar agora</button></section>
+        </section>
+
+        <section class="view" id="view-games" aria-labelledby="games-title">
+          <div class="mg3-library-shell" id="mg3-library-root">
+            <div class="mg3-library-head"><span>MIRAFRIENDS · EXPERIÊNCIAS 3D</span><h1 id="games-title">MiraGames 3D</h1><p>Seis mundos para explorar. Escolha sua próxima aventura.</p></div>
+            <div class="mg3-library">
+              <article class="mg3-game-card"><div class="mg3-cover mg3-cover-paris"><span>✦</span><small>3D WORLD</small></div><div class="mg3-card-copy"><span>Simulador de vida</span><h2>Miraculous: Paris Life</h2><p>Crie seu personagem, explore Paris e conheça moradores.</p><small>Primeira aventura</small><button type="button" data-mg3-play="paris-life">Jogar ↗</button></div></article>
+              <article class="mg3-game-card"><div class="mg3-cover mg3-cover-temple"><span>✧</span><small>3D WORLD</small></div><div class="mg3-card-copy"><span>Aventura mágica</span><h2>Miraculous: O Segredo dos Kwamis</h2><p>Explore o templo, encontre artefatos e converse com Kwamis.</p><small>Nova aventura</small><button type="button" data-mg3-play="segredo-kwamis">Jogar ↗</button></div></article>
+              <article class="mg3-game-card"><div class="mg3-cover mg3-cover-school"><span>◇</span><small>3D WORLD</small></div><div class="mg3-card-copy"><span>Simulador escolar</span><h2>Miraculous: Academia dos Portadores</h2><p>Conheça a academia, participe das atividades e faça amizades.</p><small>Nova aventura</small><button type="button" data-mg3-play="academia">Jogar ↗</button></div></article>
+              <article class="mg3-game-card"><div class="mg3-cover mg3-cover-night"><span>✦</span><small>3D WORLD</small></div><div class="mg3-card-copy"><span>Aventura e missões</span><h2>Miraculous: Guardiões de Paris</h2><p>Ajude moradores e restaure os pontos mágicos da cidade.</p><small>Nova aventura</small><button type="button" data-mg3-play="guardioes">Jogar ↗</button></div></article>
+              <article class="mg3-game-card"><div class="mg3-cover mg3-cover-island"><span>☾</span><small>3D WORLD</small></div><div class="mg3-card-copy"><span>Mistério narrativo</span><h2>Miraculous: Ilha da Maré Muda</h2><p>Investigue a ilha, descubra pistas e desvende seus segredos.</p><small>Nova aventura</small><button type="button" data-mg3-play="ilha">Jogar ↗</button></div></article>
+              <article class="mg3-game-card"><div class="mg3-cover mg3-cover-magic"><span>❖</span><small>3D WORLD</small></div><div class="mg3-card-copy"><span>Construção e simulação</span><h2>Miraculous: Meu Mundo Mágico</h2><p>Decore seu espaço mágico e organize seus ambientes.</p><small>Nova aventura</small><button type="button" data-mg3-play="mundo-magico">Jogar ↗</button></div></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="view-notifications" aria-labelledby="notifications-title">
+          <div class="page-intro"><span class="section-kicker">FIQUE POR DENTRO</span><h1 id="notifications-title">Notificações</h1><p>Acompanhe novas amizades e interações com suas publicações.</p></div>
+          <div class="section-title-row"><div><span class="section-kicker">ATIVIDADE RECENTE</span><h2>Suas atualizações</h2></div><div class="holder-call-toolbar"><button class="soft-button" id="enable-push" type="button">♧ Ativar notificações no aparelho</button><button class="soft-button" id="mark-all-read" type="button">Marcar tudo como lido</button></div><p id="push-status" class="push-status" role="status">Status das notificações ainda não verificado.</p></div>
+          <section class="follow-requests-section"><div class="section-title-row"><div><span class="section-kicker">CONTAS PRIVADAS</span><h2>Solicitações para seguir</h2></div><button class="soft-button" id="refresh-follow-requests" type="button">Atualizar</button></div><div id="follow-requests-list" class="notifications-list"><p class="muted-copy">Carregando solicitações...</p></div></section>
+          <div id="notifications-list" class="notifications-list"><div class="loading-card"><span class="loader"></span> Carregando...</div></div>
+        </section>
+
+        <section class="view" id="view-profile" aria-labelledby="profile-title">
+          <div class="page-intro"><span class="section-kicker">SEU ESPAÇO NA COMUNIDADE</span><h1 id="profile-title">Meu perfil</h1><p>Atualize suas informações e veja suas publicações.</p></div>
+          <section class="profile-hero-card"><div class="profile-cover-art" id="profile-cover-art"><span>✦</span><span>✧</span><span>✦</span></div><div class="profile-hero-content"><div class="profile-avatar avatar-profile" id="profile-avatar"><span id="profile-avatar-letter">M</span></div><div class="profile-heading"><h2 id="profile-display-name">Meu perfil</h2><span id="profile-official-badge" class="official-account-badge" hidden>✦ Conta oficial</span><span id="profile-handle">@portador</span><p id="profile-bio-display">Conte um pouco sobre você.</p><div id="profile-labels" class="profile-labels" aria-label="Etiquetas oficiais do perfil"></div></div><button id="edit-profile-button" class="button-primary profile-edit-trigger" type="button" data-open-profile-editor aria-controls="profile-editor-area" aria-expanded="false">✎ Editar perfil</button></div><div class="profile-stats"><div><strong id="profile-post-count">0</strong><span>publicações</span></div><div><strong id="profile-follower-count">0</strong><span>seguidores</span></div><div><strong id="profile-following-count">0</strong><span>seguindo</span></div></div></section>
+          <div class="profile-miraculous-row"><div><span class="section-kicker">SUA JOIA</span><strong id="profile-miraculous-name">Miraculous não selecionado</strong></div><button class="soft-button" type="button" data-change-miraculous>Trocar Miraculous ↗</button></div><div id="profile-miraculous-gallery" class="miraculous-gallery" aria-label="Arte do seu Miraculous"><img class="miraculous-gallery-wallpaper" alt="Wallpaper do Miraculous"><img class="miraculous-gallery-decor" alt="Arte decorativa do Miraculous"><img class="miraculous-gallery-decor" alt="Segunda arte decorativa do Miraculous"></div>
+          <section id="profile-editor-area" class="profile-edit-card profile-editor-panel" hidden aria-labelledby="profile-editor-title"><div class="profile-editor-heading"><div><span class="section-kicker">PERSONALIZE SEU ESPAÇO</span><h2 id="profile-editor-title">Editar perfil</h2></div><button id="cancel-profile-edit" class="soft-button" type="button">Cancelar</button></div><form id="profile-form" class="profile-form"><label class="field"><span>Apelido público</span><input id="profile-name-input" minlength="2" maxlength="30" required></label><label class="field"><span>Sobre você</span><textarea id="profile-bio-input" maxlength="240" rows="3" placeholder="Conte um pouco sobre seus interesses..."></textarea></label><label class="field"><span>Foto de perfil</span><input id="profile-avatar-file" type="file" accept="image/png,image/jpeg,image/webp,image/gif,video/mp4,video/webm"><small>Imagem/GIF ou vídeo MP4/WebM. Vídeos são limitados a 15 segundos e ficam sem áudio.</small></label><label class="field"><span>Banner do perfil</span><input id="profile-banner-file" type="file" accept="image/png,image/jpeg,image/webp,image/gif,video/mp4,video/webm"><small>Imagem/GIF ou vídeo MP4/WebM. Vídeos são limitados a 15 segundos e ficam sem áudio.</small></label><label class="profile-privacy-toggle"><input id="profile-show-saved" type="checkbox"><span>Permitir que visitantes vejam minhas publicações salvas no perfil público.</span></label><button class="danger profile-delete-button" id="profile-delete-account" type="button">Excluir minha conta</button><button class="button-primary" type="submit">Salvar perfil <span>↗</span></button><p id="profile-error" class="form-error"></p></form><div class="profile-backup-actions"><h3>Backup da sua conta</h3><p>Crie um arquivo .mirafriends criptografado com uma senha escolhida por você, ou restaure um backup anterior.</p><button id="profile-export-backup" class="soft-button" type="button">Exportar minha conta</button><button id="profile-import-backup" class="soft-button" type="button">Importar minha conta</button><input id="profile-backup-file" type="file" accept=".mirafriends,application/vnd.mirafriends.backup+json,application/json" hidden></div></section>
+          <section id="verified-manager" class="profile-edit-card verified-manager" hidden><div class="section-title-row"><div><span class="section-kicker">FERRAMENTA ADMINISTRATIVA</span><h2>Gerenciar selo verificado</h2></div></div><form id="verified-search-form" class="large-search"><span>⌕</span><input id="verified-search-input" type="search" minlength="2" placeholder="Pesquisar por usuário ou apelido"><button class="button-primary" type="submit">Pesquisar</button></form><div id="verified-search-results" class="verified-results"></div><p class="muted-copy">Somente administradores podem conceder ou retirar o selo. Cada alteração fica registrada.</p></section>
+          <div class="section-title-row"><div><span class="section-kicker">SEU CONTEÚDO</span><h2>Minhas publicações</h2></div></div><div id="profile-posts" class="feed-list"><div class="empty-state">Suas publicações aparecerão aqui.</div></div>
+        </section>
+      </main>
+
+      <aside class="sidebar sidebar-right">
+        <div class="server-card"><div class="server-card-icon">✦</div><div><strong>Servidor MiraFriends</strong><span id="app-server-label">Conexão ativa</span></div><i></i></div>
+        <div class="right-quote"><span>“</span><p>As melhores histórias começam com um simples olá.</p><small>— COMUNIDADE MIRAFRIENDS</small></div>
+        <div class="right-foot"><a href="#inicio" data-nav="home">MiraFriends</a><span>·</span><span>Comunidade online</span></div>
+      </aside>
+    </div>
+    <nav class="mobile-nav" aria-label="Navegação rápida">
+      <button class="active" type="button" data-nav="home"><span>⌂</span><small>Início</small></button>
+      <button type="button" data-nav="explore"><span>⌕</span><small>Explorar</small></button>
+      <button id="mobile-create-button" class="mobile-create-button" type="button" data-open-creator aria-label="Abrir câmera e criar publicação"><span>＋</span><small>Criar</small></button>
+      <button type="button" data-nav="messages"><span>◇</span><small>Mensagens</small></button>
+      <button id="mobile-more-button" type="button" aria-expanded="false" aria-controls="mobile-more-menu"><span>⌘</span><small>Mais</small></button>
+      <div id="mobile-more-menu" class="mobile-more-menu" role="menu" hidden>
+        <button type="button" role="menuitem" data-nav="companion"><span>✧</span><small>Meu Kwami / Mirax</small></button>
+        <button type="button" role="menuitem" data-open-mirax><span>✦</span><small>Perfil do Mirax</small></button>
+        <button type="button" role="menuitem" data-open-timer><span>◷</span><small>Cronômetro</small></button>
+        <button type="button" role="menuitem" data-nav="friends"><span>♡</span><small>Amigos</small></button>
+        <button type="button" role="menuitem" data-nav="games"><span>▧</span><small>MiraGames</small></button>
+        <button type="button" role="menuitem" data-nav="notifications"><span>♧</span><small>Notificações</small></button>
+        <button type="button" role="menuitem" data-nav="stories"><span>◌</span><small>MiraStorys</small></button>
+        <button type="button" role="menuitem" data-nav="videos"><span>▶</span><small>MiraVídeos</small></button>
+        <button type="button" role="menuitem" data-nav="events"><span>⌖</span><small>MiraEventos</small></button>
+        <button type="button" role="menuitem" data-nav="curiosidades"><span>⌬</span><small>Curiosidades</small></button>
+        <button type="button" role="menuitem" data-nav="profile"><span>◎</span><small>Meu perfil</small></button>
+        <div id="miradm-admin-menu-options" class="miradm-more-admin-group" role="group" aria-label="Áreas administrativas" hidden>
+          <span class="miradm-more-admin-heading">ÁREAS DA EQUIPE</span>
+          <button type="button" role="menuitem" data-open-miradm-tab="overview"><span>◈</span><small>Visão geral</small></button>
+          <button type="button" role="menuitem" data-open-miradm-tab="users"><span>♙</span><small>Usuários</small></button>
+          <button type="button" role="menuitem" data-open-miradm-tab="labels"><span>✧</span><small>Etiquetas</small></button>
+          <button type="button" role="menuitem" data-open-miradm-tab="official"><span>✦</span><small>Contas oficiais</small></button>
+          <button type="button" role="menuitem" data-open-miradm-tab="mirax"><span>✧</span><small>Configurar Mirax</small></button>
+          <button type="button" role="menuitem" data-open-miradm-tab="reports"><span>⚑</span><small>Denúncias</small></button>
+          <button type="button" role="menuitem" data-open-miradm-tab="holders"><span>✧</span><small>Miraculous</small></button>
+          <button type="button" role="menuitem" data-open-miradm-tab="games"><span>▧</span><small>MiraGames</small></button>
+          <button type="button" role="menuitem" data-open-miradm-tab="calls"><span>◉</span><small>Chamadas</small></button>
+          <button type="button" role="menuitem" data-open-miradm-tab="audit"><span>⌁</span><small>Auditoria</small></button>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="desktop-app-dock" aria-label="Barra de aplicativos">
+      <span class="dock-orbit" aria-hidden="true">✦</span>
+      <button type="button" data-nav="home" title="Início"><span>⌂</span><small>Início</small></button>
+      <button type="button" data-nav="explore" title="Explorar"><span>⌕</span><small>Explorar</small></button>
+      <button type="button" data-nav="messages" title="Mensagens"><span>◇</span><small>Chat</small></button>
+      <button type="button" data-nav="companion" title="Meu Kwami"><span>✧</span><small>Kwami</small></button>
+      <button type="button" data-nav="games" title="MiraGames"><span>▧</span><small>Jogos</small></button>
+      <button type="button" data-nav="curiosidades" title="Curiosidades"><span>⌬</span><small>Info</small></button>
+      <button type="button" data-nav="notifications" title="Notificações"><span>♧</span><small>Avisos</small></button>
+      
+    </nav>
+  </div>
+
+  <section id="miradm-fullscreen-layer" class="miradm-fullscreen-layer" hidden aria-label="Central administrativa MiraDM">
+    <iframe id="miradm-fullscreen-frame" title="Central administrativa MiraDM" src="about:blank" loading="eager" referrerpolicy="same-origin" allow="clipboard-read; clipboard-write"></iframe>
+  </section>
+
+  <aside id="kwami-floating-widget" class="kwami-floating-widget" hidden aria-label="Companheiro Kwami flutuante">
+    <div id="kwami-float-note" class="kwami-float-note" role="status" aria-live="polite" hidden></div>
+    <button id="kwami-float-toggle" class="kwami-float-toggle" type="button" aria-label="Conversar com seu Kwami"><span id="kwami-float-custom-sigil" class="kwami-custom-sigil" hidden></span><img id="kwami-float-image" src="assets__miraculous__borboleta__kwami.png" alt="Seu Kwami"><span class="kwami-float-spark">✦</span></button>
+    <section id="kwami-float-panel" class="kwami-float-panel" hidden><header><div><small>COMPANHEIRO DIGITAL</small><strong id="kwami-float-name">Seu Kwami</strong><small id="kwami-float-personality">Companheiro mágico</small></div><button id="kwami-float-close" type="button" aria-label="Fechar conversa">×</button></header><div id="kwami-float-messages" class="kwami-float-messages"><p>Estou aqui! Vamos conversar?</p></div><form id="kwami-float-form"><input id="kwami-float-input" maxlength="1000" placeholder="Fale com seu Kwami..." autocomplete="off" required><button type="submit">↗</button></form></section>
+  </aside>
+  <section id="miraculous-call-overlay" class="miraculous-call-overlay" hidden aria-live="polite"><div class="miraculous-call-card"><div class="call-orbit"><span>✦</span><i></i><i></i></div><span class="section-kicker" id="magic-call-kicker">CHAMADA MIRACULOUS</span><h2 id="magic-call-title">Chamada em andamento</h2><p id="magic-call-status">Conectando...</p><video id="magic-local-video" class="magic-local-video" autoplay muted playsinline hidden></video><div id="magic-call-participants" class="magic-call-participants"></div><div class="magic-call-controls" id="magic-call-controls" hidden><button id="magic-call-toggle-mic" class="soft-button" type="button">Microfone ligado</button><button id="magic-call-toggle-camera" class="soft-button" type="button">Câmera ligada</button><button id="magic-call-switch-camera" class="soft-button" type="button">Trocar câmera</button></div><div class="magic-call-actions"><button id="magic-call-accept" class="button-primary" type="button" hidden>Atender</button><button id="magic-call-decline" class="soft-button" type="button" hidden>Recusar</button><button id="magic-call-end" class="call-end-button" type="button">Encerrar chamada</button></div></div></section>
+
+  <div id="connection-offline-banner" class="connection-offline-banner" hidden><span>◉</span><div><strong>Modo local ativo</strong><small>Servidor indisponível. O Kwami e os jogos offline continuam funcionando; as funções sociais voltam quando a conexão retornar.</small></div><button type="button" id="offline-retry">Tentar reconectar</button></div>
+<section id="creator-modal" class="creator-modal" hidden role="dialog" aria-modal="true" aria-labelledby="creator-modal-title"><div class="creator-modal-backdrop" data-close-creator></div><div class="creator-modal-dialog"><header><div><span class="section-kicker">CÂMERA MIRAFRIENDS</span><h2 id="creator-modal-title">Criar publicação</h2></div><button type="button" id="creator-modal-x" aria-label="Fechar">×</button></header><section class="composer-card creator-modal-card">
+                <div class="composer-top"><div class="profile-avatar" id="composer-avatar"><span id="composer-avatar-letter">M</span></div><div><strong id="composer-name">Compartilhe com a comunidade</strong><small>O que está acontecendo hoje?</small></div></div>
+                <form id="post-form"><textarea id="post-body" maxlength="3000" rows="3" placeholder="Escreva algo que você gostaria de compartilhar..."></textarea><div class="composer-media-row"><label class="file-chip">▧ Galeria (foto/vídeo)<input id="post-image" type="file" accept="image/png,image/jpeg,image/webp,image/gif,video/mp4,video/webm" hidden></label><span id="post-image-name">Nenhuma imagem selecionada</span></div><img id="post-image-preview" class="upload-preview" alt="Prévia da imagem da publicação" hidden><video id="post-video-preview" class="upload-preview" controls playsinline hidden></video><div class="creator-camera-tools"><video id="creator-camera-preview" autoplay muted playsinline hidden></video><canvas id="creator-camera-canvas" hidden></canvas><div class="creator-camera-buttons"><button id="creator-camera-start" class="soft-button" type="button">Abrir câmera</button><button id="creator-camera-capture" class="soft-button" type="button" disabled>Capturar foto</button><button id="creator-record-start" class="soft-button" type="button" disabled>Gravar vídeo</button><button id="creator-record-stop" class="soft-button" type="button" hidden>Parar gravação</button><button id="creator-camera-close" class="soft-button" type="button" hidden>Fechar câmera</button></div><small class="muted-copy creator-audio-note">Vídeos capturados nesta versão são publicados sem áudio pelo processamento atual do servidor.</small><label class="field creator-cover-field"><span>Capa do vídeo (opcional)</span><input id="creator-cover-file" type="file" accept="image/png,image/jpeg,image/webp"></label><label class="field creator-visibility-field"><span>Visibilidade</span><select id="post-visibility"><option value="public">Público</option><option value="friends">Amigos</option><option value="private">Privado</option></select></label></div><div class="creator-edit-tools"><span>Editar imagem:</span><button type="button" id="creator-filter-normal" class="soft-button active">Normal</button><button type="button" id="creator-filter-bright" class="soft-button">Brilho</button><button type="button" id="creator-filter-mono" class="soft-button">P&B</button></div><div class="shield-note"><span>🪬</span><div><strong>Guardião das Publicações</strong><small>Filtro automático básico para proteger dados pessoais e reduzir spam em posts públicos. Mensagens privadas não passam por esse filtro.</small></div></div><div class="composer-footer"><span><i>✦</i> Sua publicação ficará no servidor.</span><button class="button-primary" type="submit">Publicar <span>↗</span></button></div><button id="creator-modal-close" class="soft-button creator-close" type="button">Fechar</button><p id="post-error" class="form-error"></p></form>
+              </section></div></section>
+<section id="public-profile-modal" class="mf-overlay-modal" hidden role="dialog" aria-modal="true" aria-label="Perfil público"><div class="mf-overlay-backdrop" data-close-public-profile></div><div class="mf-overlay-dialog"><header><h2>Perfil do portador</h2><button type="button" data-close-public-profile aria-label="Fechar">×</button></header><div id="public-profile-body"></div></div></section>
+<section id="mirax-profile-modal" class="mf-overlay-modal" hidden role="dialog" aria-modal="true" aria-label="Perfil do Mirax"><div class="mf-overlay-backdrop" data-close-mirax></div><div class="mf-overlay-dialog"><header><h2>Perfil oficial</h2><button type="button" data-close-mirax aria-label="Fechar">×</button></header><div class="mirax-public-head"><span class="mirax-avatar">✦</span><div><span class="section-kicker">INTELIGÊNCIA OFICIAL MIRAFRIENDS</span><h2 id="mirax-profile-name">Mirax</h2><p id="mirax-profile-bio"></p></div></div><div id="mirax-posts" class="feed-list"></div></div></section>
+<section id="mf-timer-modal" class="mf-overlay-modal" hidden role="dialog" aria-modal="true" aria-label="Cronômetro"><div class="mf-overlay-backdrop" data-close-timer></div><div class="mf-overlay-dialog timer-dialog"><header><h2>Cronômetro</h2><button type="button" data-close-timer aria-label="Fechar">×</button></header><div id="mf-timer-display" class="mf-timer-display">05:00</div><div class="timer-duration-row"><label>Minutos<input id="mf-timer-minutes" type="number" min="0" max="180" value="5"></label><label>Segundos<input id="mf-timer-seconds" type="number" min="0" max="59" value="0"></label></div><div class="timer-actions"><button id="mf-timer-start" class="button-primary" type="button">Iniciar</button><button id="mf-timer-pause" class="soft-button" type="button" disabled>Pausar</button><button id="mf-timer-reset" class="soft-button" type="button">Reiniciar</button></div><p id="mf-timer-status" class="muted-copy" role="status">Defina o tempo e inicie a contagem.</p></div></section>
+  <section id="story-viewer" class="story-viewer" hidden aria-modal="true" role="dialog" aria-label="Visualizador de Story"><button id="story-viewer-close" class="story-viewer-close" type="button" aria-label="Fechar Story">×</button><button id="story-viewer-prev" class="story-viewer-arrow prev" type="button" aria-label="Story anterior">‹</button><div id="story-viewer-content" class="story-viewer-content"></div><button id="story-viewer-next" class="story-viewer-arrow next" type="button" aria-label="Próximo Story">›</button></section>
+  <section id="backup-restore-modal" class="backup-restore-modal" hidden role="dialog" aria-modal="true" aria-labelledby="backup-restore-title"><div class="backup-restore-card"><span class="section-kicker">BACKUP MIRAFRIENDS</span><h2 id="backup-restore-title">Encontramos um backup da sua conta. Deseja restaurar seus dados?</h2><p>Confirme a senha que foi usada para criptografar o arquivo. O servidor verifica que o backup pertence ao usuário conectado e evita duplicar itens na reimportação.</p><label class="field"><span>Senha do backup</span><input id="backup-password" type="password" autocomplete="off" placeholder="Senha usada ao exportar"></label><p id="backup-restore-error" class="form-error" role="alert"></p><div class="backup-restore-actions"><button id="backup-restore-confirm" class="button-primary" type="button">Restaurar backup</button><button id="backup-restore-later" class="soft-button" type="button">Fazer isso depois</button></div></div></section>
+  <div id="report-modal" class="report-modal" hidden>
+    <form id="report-form" class="report-dialog">
+      <button class="report-close" id="report-close" type="button" aria-label="Fechar">×</button>
+      <span class="section-kicker">AJUDE A MANTER A COMUNIDADE SEGURA</span>
+      <h2>Enviar denúncia</h2>
+      <p>Informe o que aconteceu. A denúncia será encaminhada ao sistema de moderação do MiraFriends.</p>
+      <label class="field"><span>Motivo</span><select id="report-reason" required><option value="">Selecione um motivo</option><option>Assédio ou intimidação</option><option>Spam ou golpe</option><option>Conteúdo inadequado</option><option>Fingindo ser outra pessoa</option><option>Outro motivo</option></select></label>
+      <label class="field"><span>Detalhes (opcional)</span><textarea id="report-details" maxlength="1000" rows="3" placeholder="Conte um pouco mais..."></textarea></label>
+      <p id="report-error" class="form-error"></p>
+      <button class="button-primary button-wide" type="submit">Enviar denúncia <span>↗</span></button>
+    </form>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="mf-cloud-config.js"></script>
+  <script src="kwami-local.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="miragames-3d.js"></script>
+  <script src="app.js?v=5.3.1"></script>
+  <script src="ui-enhancements.js"></script>
+</body>
+</html>

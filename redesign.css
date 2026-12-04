@@ -1,0 +1,156 @@
+/* MiraFriends Revolution 4.5.0 — visual refresh, accessible themes and responsive web layout */
+:root{--mf-brand-red:#c9273e;--mf-brand-ink:#17151a;--mf-surface-glass:rgba(29,24,38,.84);--mf-accent-glow:rgba(201,39,62,.22);--mf-border-strong:rgba(226,205,224,.16);--mf-ease:cubic-bezier(.2,.72,.2,1)}
+html{scroll-padding-top:90px}
+body{background:radial-gradient(ellipse at 12% 0%,rgba(201,39,62,.12),transparent 30%),radial-gradient(ellipse at 90% 20%,rgba(113,86,176,.14),transparent 34%),linear-gradient(145deg,#0e0d13,#17131e 52%,#0e1018);}
+button,a,input,textarea,select{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid rgba(222,87,111,.75);outline-offset:3px}
+/* Splash screen using the supplied official logo */
+.mf-splash{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;align-content:center;gap:22px;padding:30px;background:radial-gradient(ellipse at 50% 48%,#fff 0%,#fff 43%,#f6f4f5 100%);color:#262329;opacity:1;visibility:visible;transition:opacity .55s ease,visibility .55s ease}
+.mf-splash.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+.mf-splash-glow{position:absolute;width:min(70vw,520px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(219,46,67,.11),rgba(220,220,229,.06) 56%,transparent 72%);filter:blur(8px);animation:mf-splash-breathe 2.1s ease-in-out infinite;pointer-events:none}
+.mf-splash>img{position:relative;z-index:1;display:block;width:min(86vw,650px);height:auto;max-height:48vh;object-fit:contain;mix-blend-mode:multiply;animation:mf-splash-logo .8s var(--mf-ease) both}
+.mf-splash-caption{position:relative;z-index:1;display:flex;align-items:center;gap:10px;color:#776c72;font-size:10px;font-weight:850;letter-spacing:.24em;text-align:center}
+.mf-splash-caption i{width:19px;height:1px;background:linear-gradient(90deg,transparent,#c9273e)}.mf-splash-caption i:last-child{transform:rotate(180deg)}
+.mf-splash-progress{position:relative;z-index:1;width:118px;height:3px;overflow:hidden;border-radius:99px;background:#eadfe2}.mf-splash-progress span{display:block;width:35%;height:100%;border-radius:inherit;background:linear-gradient(90deg,#8f172a,#d9445a);animation:mf-splash-load 1.55s ease-in-out infinite}
+@keyframes mf-splash-logo{from{opacity:0;transform:translateY(13px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes mf-splash-breathe{0%,100%{transform:scale(.94);opacity:.58}50%{transform:scale(1.05);opacity:1}}
+@keyframes mf-splash-load{from{transform:translateX(-120%)}to{transform:translateX(330%)}}
+/* Theme controls */
+.mf-auth-side{position:relative}
+.mf-auth-tools{display:flex;justify-content:flex-end;width:min(100%,560px);margin:0 auto -3px;padding:0 4px}
+.mf-theme-toggle{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:42px;min-height:40px;padding:0 12px;border:1px solid rgba(218,195,222,.18);border-radius:13px;background:rgba(255,255,255,.055);color:#f8edf4;font:750 11px/1 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer;transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.mf-theme-toggle:hover{transform:translateY(-1px);border-color:rgba(232,112,132,.5);box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.mf-theme-glyph{display:grid;place-items:center;width:20px;height:20px;font-size:18px;line-height:1}
+.mf-theme-toggle-app{width:39px;height:39px;min-width:39px;padding:0;border-radius:12px;background:rgba(255,255,255,.045)}
+.mf-theme-toggle-app .mf-theme-glyph{font-size:17px}
+/* Dark mode refresh */
+#app-shell .topbar{border-bottom-color:rgba(235,205,218,.12);background:rgba(18,15,22,.9);box-shadow:0 9px 32px rgba(0,0,0,.2),inset 0 -1px rgba(255,255,255,.025)}
+#app-shell .app-layout{width:min(1480px,100% - 56px);grid-template-columns:232px minmax(0,1fr) 238px;gap:24px;margin-top:25px}
+#app-shell .content-area{min-width:0}
+#app-shell .sidebar-user-card,#app-shell .sigil-cabinet,#app-shell .composer-card,#app-shell .post-card,#app-shell .side-card,#app-shell .profile-hero-card,#app-shell .profile-edit-card,#app-shell .conversation-panel,#app-shell .chat-panel,#app-shell .server-card{border-color:var(--mf-border-strong);box-shadow:0 16px 44px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.035)}
+#app-shell .sidebar-user-card{background:linear-gradient(155deg,rgba(48,32,43,.94),rgba(24,21,31,.96))}
+#app-shell .top-search{border-color:rgba(221,193,208,.15);background:rgba(255,255,255,.045)}
+#app-shell .top-search:focus-within{border-color:rgba(226,80,105,.62);box-shadow:0 0 0 3px rgba(201,39,62,.12)}
+#app-shell .welcome-banner{border:1px solid rgba(229,194,211,.18);box-shadow:0 18px 52px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.08)}
+#app-shell .section-title-row h2,#app-shell .page-intro h1{letter-spacing:-.045em}
+#app-shell .nav-link{border-radius:12px;transition:background .18s ease,color .18s ease,transform .18s ease}
+#app-shell .nav-link:hover{transform:translateX(2px);background:rgba(255,255,255,.045)}
+#app-shell .nav-link.active{background:linear-gradient(100deg,rgba(201,39,62,.2),rgba(157,116,191,.12));box-shadow:inset 2px 0 var(--mf-accent, var(--purple)),inset 0 0 0 1px rgba(224,156,173,.12)}
+#app-shell .button-primary{background:linear-gradient(110deg,#a91f36,#cf4661 58%,#9878d6);box-shadow:0 9px 26px rgba(175,40,70,.2),inset 0 1px rgba(255,255,255,.2)}
+#app-shell .button-primary:hover{filter:brightness(1.08);transform:translateY(-2px)}
+#app-shell .post-action{border-radius:11px;transition:background .18s ease,transform .18s ease}
+#app-shell .post-action:hover{transform:translateY(-1px);background:rgba(201,39,62,.12)}
+#app-shell .desktop-app-dock{border-color:rgba(221,192,213,.18);background:linear-gradient(120deg,rgba(28,22,32,.95),rgba(23,26,39,.95));box-shadow:0 18px 55px rgba(0,0,0,.48),inset 0 1px rgba(255,255,255,.06)}
+#app-shell .desktop-app-dock button.active,#app-shell .desktop-app-dock button:hover{color:#fff;background:rgba(201,39,62,.16)}
+#app-shell .mobile-nav{border-color:rgba(221,184,205,.26);background:linear-gradient(115deg,rgba(25,18,29,.94),rgba(18,25,39,.92)),var(--mf-current-wallpaper,none)}
+#app-shell[data-miraculous] .section-kicker,#app-shell[data-miraculous] .welcome-kicker{color:var(--purple)}
+#app-shell[data-miraculous] .nav-link.active{box-shadow:inset 2px 0 var(--purple),inset 0 0 0 1px rgba(255,255,255,.07)}
+/* Make each holder's own Miraculous accent visible without removing its wallpaper */
+#app-shell[data-miraculous="joaninha"]{--mf-accent:#ff8298}
+#app-shell[data-miraculous="gato"]{--mf-accent:#b9e4a1}
+#app-shell[data-miraculous="raposa"]{--mf-accent:#ffc17e}
+#app-shell[data-miraculous="tartaruga"]{--mf-accent:#8de2c2}
+#app-shell[data-miraculous="abelha"]{--mf-accent:#ffe17c}
+#app-shell[data-miraculous="borboleta"]{--mf-accent:#c8a0ff}
+#app-shell[data-miraculous="pavao"]{--mf-accent:#83d7e7}
+#app-shell[data-miraculous="serpente"]{--mf-accent:#a8e0a1}
+#app-shell[data-miraculous="dragao"]{--mf-accent:#ff9a9b}
+#app-shell[data-miraculous="cavalo"]{--mf-accent:#9fc8ff}
+#app-shell[data-miraculous="coelho"]{--mf-accent:#d6b1ff}
+#app-shell[data-miraculous="rato"]{--mf-accent:#f0b4dc}
+#app-shell[data-miraculous="boi"]{--mf-accent:#d6a4ff}
+#app-shell[data-miraculous="tigre"]{--mf-accent:#ffb16d}
+#app-shell[data-miraculous="porco"]{--mf-accent:#ffa8d6}
+#app-shell[data-miraculous="cao"]{--mf-accent:#f4d18e}
+#app-shell[data-miraculous="galo"]{--mf-accent:#ffce84}
+#app-shell[data-miraculous="cabra"]{--mf-accent:#a8e5dc}
+#app-shell[data-miraculous="macaco"]{--mf-accent:#f2c47e}
+/* Light theme */
+html[data-theme="light"]{color-scheme:light;--bg:#f4f5f9;--panel:#fff;--panel-soft:#f8f8fc;--panel-raised:#fff;--line:rgba(37,34,52,.12);--text:#242333;--muted:#666579;--muted2:#858399;--shadow:0 14px 40px rgba(35,28,54,.08)}
+html[data-theme="light"] body{background:radial-gradient(ellipse at 8% -5%,rgba(215,48,73,.09),transparent 33%),radial-gradient(ellipse at 95% 12%,rgba(130,110,188,.09),transparent 35%),linear-gradient(150deg,#f7f7fb,#f0f1f7 58%,#f8f8fb);color:#242333}
+html[data-theme="light"] .ambient{opacity:.09}
+html[data-theme="light"] .mf-theme-toggle{border-color:rgba(59,48,68,.14);background:rgba(255,255,255,.84);color:#40313a;box-shadow:0 5px 16px rgba(35,28,54,.07)}
+html[data-theme="light"] .mf-theme-toggle:hover{border-color:rgba(201,39,62,.38)}
+html[data-theme="light"] .mf-auth-revolution{background:radial-gradient(ellipse at 15% 18%,rgba(201,39,62,.09),transparent 42%),radial-gradient(ellipse at 78% 78%,rgba(91,109,169,.08),transparent 42%),#f5f4f8}
+html[data-theme="light"] .mf-auth-world{border-color:rgba(104,77,103,.12);background:linear-gradient(155deg,rgba(255,255,255,.82),rgba(245,241,247,.92));box-shadow:0 25px 65px rgba(44,32,55,.08)}
+html[data-theme="light"] .mf-world-copy h1{color:#292632}
+html[data-theme="light"] .mf-world-copy h1 em{color:#b7203a;text-shadow:none}
+html[data-theme="light"] .mf-world-copy p,html[data-theme="light"] .mf-world-foot{color:#716978}
+html[data-theme="light"] .mf-auth-card{border-color:rgba(78,55,79,.13);background:linear-gradient(155deg,rgba(255,255,255,.98),rgba(250,248,251,.98));box-shadow:0 24px 70px rgba(43,28,48,.12),inset 0 1px #fff}
+html[data-theme="light"] .mf-auth-heading h2{color:#282330}
+html[data-theme="light"] .mf-auth-heading p,html[data-theme="light"] .mf-auth-field small{color:#777182}
+html[data-theme="light"] .mf-auth-kicker,html[data-theme="light"] .mf-auth-field>span{color:#554653}
+html[data-theme="light"] .mf-auth-switch{border-color:rgba(64,48,69,.1);background:#f0edf3}
+html[data-theme="light"] .mf-auth-switch button{color:#746d7b}
+html[data-theme="light"] .mf-auth-switch button.active{color:#fff;background:linear-gradient(120deg,#b52540,#d85a71);box-shadow:0 7px 18px rgba(180,38,66,.16)}
+html[data-theme="light"] .mf-auth-field input{border-color:rgba(62,48,66,.15);background:#fff;color:#25212d}
+html[data-theme="light"] .mf-auth-field input::placeholder{color:#a29ba8}
+html[data-theme="light"] .mf-auth-secure{border-color:rgba(64,48,69,.1)}
+html[data-theme="light"] .mf-auth-secure strong{color:#403742}
+html[data-theme="light"] .mf-auth-secure small,html[data-theme="light"] .mf-auth-footer{color:#77717c}
+html[data-theme="light"] .mf-server-status{color:#686172}
+html[data-theme="light"] .auth-backup-actions button{border-color:rgba(74,54,75,.15);background:#fff;color:#655164}
+html[data-theme="light"] .mf-picker-revolution{border-color:rgba(85,62,93,.14);background:radial-gradient(ellipse at 50% -10%,rgba(188,67,105,.08),transparent 55%),linear-gradient(145deg,#fff,#f3f2f8);box-shadow:0 28px 75px rgba(40,30,52,.12)}
+html[data-theme="light"] .mf-picker-revolution .picker-heading h1,html[data-theme="light"] .mf-picker-revolution .mf-choice-label{color:#282432}
+html[data-theme="light"] .mf-picker-revolution .picker-heading p,html[data-theme="light"] .mf-picker-revolution .mf-picker-step{color:#706879}
+html[data-theme="light"] .mf-picker-revolution .miraculous-option{border-color:rgba(66,51,79,.14);background:linear-gradient(155deg,#fff,#f5f1f7);color:#342d3b;box-shadow:0 6px 20px rgba(40,30,52,.05)}
+html[data-theme="light"] .mf-picker-revolution .miraculous-option small{color:#7d7581}
+html[data-theme="light"] .mf-selected-preview{border-color:rgba(73,54,87,.14);background:linear-gradient(120deg,rgba(203,73,101,.08),rgba(124,113,168,.07)),#fff}
+html[data-theme="light"] .mf-selected-copy strong{color:#302b38}
+html[data-theme="light"] .mf-selected-copy small,html[data-theme="light"] .mf-selected-copy span{color:#786f7e}
+html[data-theme="light"] #app-shell{background:transparent;color:#252432}
+html[data-theme="light"] #app-shell .topbar{background:rgba(255,255,255,.92);border-bottom-color:rgba(45,40,58,.1);box-shadow:0 8px 26px rgba(33,26,46,.07)}
+html[data-theme="light"] #app-shell .brand-lockup small{color:#807684}
+html[data-theme="light"] #app-shell .top-search{border-color:rgba(45,40,58,.13);background:#f5f4f8;color:#767080}
+html[data-theme="light"] #app-shell .top-search input{color:#272433}
+html[data-theme="light"] #app-shell .top-search input::placeholder{color:#9992a0}
+html[data-theme="light"] #app-shell .icon-button{border-color:rgba(45,40,58,.14);background:#f7f6fa;color:#514a58}
+html[data-theme="light"] #app-shell .sidebar-user-card,html[data-theme="light"] #app-shell .sigil-cabinet,html[data-theme="light"] #app-shell .composer-card,html[data-theme="light"] #app-shell .post-card,html[data-theme="light"] #app-shell .side-card,html[data-theme="light"] #app-shell .profile-hero-card,html[data-theme="light"] #app-shell .profile-edit-card,html[data-theme="light"] #app-shell .conversation-panel,html[data-theme="light"] #app-shell .chat-panel,html[data-theme="light"] #app-shell .server-card,html[data-theme="light"] #app-shell .holder-card,html[data-theme="light"] #app-shell .notification-item,html[data-theme="light"] #app-shell .kwami-chat-card,html[data-theme="light"] #app-shell .story-rail-card,html[data-theme="light"] #app-shell .video-compose-card,html[data-theme="light"] #app-shell .event-compose-card,html[data-theme="light"] #app-shell .feed-aside>*,html[data-theme="light"] #app-shell .conversation-item{border-color:rgba(43,38,58,.11);background:linear-gradient(150deg,rgba(255,255,255,.98),rgba(250,249,252,.98));box-shadow:0 10px 32px rgba(36,28,47,.055),inset 0 1px #fff;color:#282532}
+html[data-theme="light"] #app-shell .sidebar-user-card strong,html[data-theme="light"] #app-shell .sidebar-user-card small,html[data-theme="light"] #app-shell .section-title-row h2,html[data-theme="light"] #app-shell .page-intro h1,html[data-theme="light"] #app-shell .post-author strong,html[data-theme="light"] #app-shell .post-body,html[data-theme="light"] #app-shell .profile-heading h2,html[data-theme="light"] #app-shell .profile-display-name,html[data-theme="light"] #app-shell .chat-head strong,html[data-theme="light"] #app-shell .conversation-item strong{color:#292534}
+html[data-theme="light"] #app-shell .muted-copy,html[data-theme="light"] #app-shell .page-intro p,html[data-theme="light"] #app-shell .post-meta,html[data-theme="light"] #app-shell .post-stats,html[data-theme="light"] #app-shell .conversation-meta,html[data-theme="light"] #app-shell .section-kicker,html[data-theme="light"] #app-shell .welcome-kicker{color:#787183}
+html[data-theme="light"] #app-shell .welcome-banner{border-color:rgba(62,44,65,.13);box-shadow:0 14px 34px rgba(40,30,55,.08)}
+html[data-theme="light"] #app-shell .welcome-copy h1{color:#fff}
+html[data-theme="light"] #app-shell .welcome-copy p{color:rgba(255,255,255,.86)}
+html[data-theme="light"] #app-shell .nav-link{color:#625a69}
+html[data-theme="light"] #app-shell .nav-link:hover{background:rgba(201,39,62,.06);color:#a51e36}
+html[data-theme="light"] #app-shell .nav-link.active{background:linear-gradient(100deg,rgba(201,39,62,.1),rgba(148,112,185,.08));color:#9e1f38;box-shadow:inset 2px 0 var(--purple),inset 0 0 0 1px rgba(201,39,62,.08)}
+html[data-theme="light"] #app-shell .profile-shortcut,html[data-theme="light"] #app-shell .soft-button,html[data-theme="light"] #app-shell .post-action{border-color:rgba(51,43,62,.14);background:#f6f4f8;color:#584d5c}
+html[data-theme="light"] #app-shell input,html[data-theme="light"] #app-shell textarea,html[data-theme="light"] #app-shell select,html[data-theme="light"] .backup-restore-card input{border-color:rgba(51,43,62,.16);background:#fff;color:#272432}
+html[data-theme="light"] #app-shell input::placeholder,html[data-theme="light"] #app-shell textarea::placeholder{color:#9a93a1}
+html[data-theme="light"] #app-shell .mobile-nav{border-color:rgba(54,44,65,.13);background:rgba(255,255,255,.94);box-shadow:0 12px 35px rgba(33,26,46,.16)}
+html[data-theme="light"] #app-shell .mobile-nav>button{color:#756d7c}
+html[data-theme="light"] #app-shell .mobile-nav>button span{color:#a12440;text-shadow:none}
+html[data-theme="light"] #app-shell .mobile-nav>button.active{color:#9c1e37;background:rgba(201,39,62,.08);border-color:rgba(201,39,62,.12);box-shadow:none}
+html[data-theme="light"] #app-shell .mobile-more-menu{border-color:rgba(55,43,64,.14);background:rgba(255,255,255,.97);box-shadow:0 16px 42px rgba(35,28,47,.16)}
+html[data-theme="light"] #app-shell .mobile-more-menu button{border-color:rgba(55,43,64,.1);background:#faf9fc;color:#4f4655}
+html[data-theme="light"] #app-shell .desktop-app-dock{border-color:rgba(55,43,64,.14);background:rgba(255,255,255,.95);box-shadow:0 14px 42px rgba(35,28,47,.16)}
+html[data-theme="light"] #app-shell .desktop-app-dock button,html[data-theme="light"] #app-shell .desktop-app-dock a{color:#665d6b}
+html[data-theme="light"] #app-shell .desktop-app-dock button:hover,html[data-theme="light"] #app-shell .desktop-app-dock button.active{color:#a01f3a;background:rgba(201,39,62,.08)}
+html[data-theme="light"] #app-shell .server-card span,html[data-theme="light"] #app-shell .right-quote p,html[data-theme="light"] #app-shell .right-quote small{color:#716a78}
+html[data-theme="light"] #app-shell .post-comments,html[data-theme="light"] #app-shell .chat-messages{color:#292534}
+html[data-theme="light"] #app-shell .chat-message{background:#f3f1f6;color:#332e3b;border-color:rgba(51,43,62,.1)}
+html[data-theme="light"] #app-shell .chat-message.mine{background:#f8e9ed;color:#522d38}
+html[data-theme="light"] .backup-restore-card,html[data-theme="light"] .report-dialog{border-color:rgba(55,43,64,.14);background:#fff;color:#292534}
+html[data-theme="light"] .backup-restore-card p,html[data-theme="light"] .report-dialog p{color:#706978}
+html[data-theme="light"] #toast{box-shadow:0 10px 30px rgba(30,24,38,.18)}
+/* Wide-screen web presentation and tablet/mobile refinements */
+@media(min-width:1450px){#app-shell .app-layout{width:min(1560px,100% - 76px);grid-template-columns:250px minmax(0,1fr) 260px;gap:28px}#app-shell .topbar{padding-inline:max(30px,calc((100vw - 1560px)/2))}}
+@media(max-width:1100px) and (min-width:781px){#app-shell .app-layout{width:calc(100% - 36px);grid-template-columns:205px minmax(0,1fr);gap:20px}#app-shell .sidebar-right{display:none}#app-shell .topbar{padding-inline:18px}}
+@media(max-width:780px){.mf-splash>img{width:min(89vw,560px);max-height:34vh}.mf-auth-tools{width:100%;padding:0 3px}.mf-theme-toggle-auth{min-height:38px}#app-shell .app-layout{width:100%;margin-top:14px;padding-inline:13px}#app-shell .topbar{gap:7px}#app-shell .topbar-actions{gap:5px}#app-shell .mf-theme-toggle-app{width:34px;min-width:34px;height:34px;min-height:34px}#app-shell .topbar .top-avatar{width:34px;height:34px}#app-shell .top-search{min-width:0}#app-shell .top-search kbd{display:none}}
+@media(max-width:410px){.mf-splash-caption{font-size:8px;letter-spacing:.18em}.mf-theme-toggle-auth{padding:0 10px}#app-shell .topbar .brand-lockup small{display:none}#app-shell .topbar .brand-symbol{width:31px;height:31px}#app-shell .topbar-actions .online-badge{display:none}#app-shell .mf-theme-toggle-app{width:32px;min-width:32px;height:32px}#app-shell .top-search{max-width:none;flex:1}}
+@media(prefers-reduced-motion:reduce){.mf-splash-glow,.mf-splash>img,.mf-splash-progress span{animation:none!important}.mf-splash,.mf-theme-toggle{transition:none!important}}
+
+/* Atalhos administrativos: só são exibidos depois do gesto de sete toques. */
+#app-shell .mobile-more-menu{max-height:min(72vh,560px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#app-shell .mobile-more-menu{max-height:min(72dvh,560px)}
+#app-shell .miradm-more-admin-group{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding-top:10px;margin-top:5px;border-top:1px solid rgba(190,174,255,.2)}
+#app-shell .miradm-more-admin-group[hidden],#app-shell .miradm-admin-sidebar-options[hidden]{display:none!important}
+#app-shell .miradm-more-admin-heading{grid-column:1/-1;padding:2px 4px 3px;color:#c8b6ed;font-size:9px;font-weight:900;letter-spacing:.13em}
+#app-shell .miradm-admin-sidebar-options{display:grid;gap:3px;padding-top:10px;margin-top:7px;border-top:1px solid rgba(190,174,255,.18)}
+#app-shell .miradm-admin-sidebar-options .nav-label{margin:0 0 3px}
+#app-shell .miradm-admin-sidebar-options .nav-link{font-size:12px}
+html[data-theme="light"] #app-shell .miradm-more-admin-group{border-top-color:rgba(55,43,64,.13)}
+html[data-theme="light"] #app-shell .miradm-more-admin-heading{color:#78648e}
+html[data-theme="light"] #app-shell .miradm-admin-sidebar-options{border-top-color:rgba(55,43,64,.13)}
+
+@media(max-width:780px){#app-shell .miradm-admin-sidebar-options{display:none!important}}

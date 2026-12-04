@@ -1,0 +1,6 @@
+SERVIDOR CENTRAL MIRA FRIENDS
+
+Os aplicativos apontam para: https://mirafriends-big-update.onrender.com
+Contrato/API: 3.0.0
+
+Não há credenciais PostgreSQL ou JWT no frontend. Se CORS_ORIGINS estiver definido no Render, inclua a origem exata do AppMint/PWA.

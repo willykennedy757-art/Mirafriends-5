@@ -1,0 +1,120 @@
+{
+  "name": "MiraDM client + painel administrativo — MiraFriends 5.3.0",
+  "version": "5.3.0",
+  "api_version": "5.3.0",
+  "all_files_in_zip_root": true,
+  "friendship_required_for_new_messages": true,
+  "official_account_badge": "✦ Conta oficial",
+  "files": [
+    {
+      "path": "MiraDM__CHANGELOG_2.0.0.md",
+      "size_bytes": 1136,
+      "sha256": "0f744a939811e7d6c285dce62b1369d7c6cfc18b21b8c7875fdbcd68cb1b097b"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_2.1.0.md",
+      "size_bytes": 539,
+      "sha256": "affbee6731f776b26627971a3b1233d544ec414475f894b26df68a88cb772b35"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_4.1.0.md",
+      "size_bytes": 406,
+      "sha256": "57949478ec40d7c02e9abc83556b0c862f1ef5fd90a30d603391ac9723b63a52"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_4.1.2.md",
+      "size_bytes": 395,
+      "sha256": "38014f7270f112e746088ead3b8b255b978036615a3e9e34d15a0ce55709c761"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_4.2.1.md",
+      "size_bytes": 196,
+      "sha256": "c5137bcaef60b4f07238b9de213d8ae3c79ed8777dc9a41bbb931dd940ec4a6c"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_4.4.0.md",
+      "size_bytes": 660,
+      "sha256": "9cb22d7a419d54be36288014cd22a9f5992519174497717fe95eaa7134a88451"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_5.1.0.md",
+      "size_bytes": 476,
+      "sha256": "eedd41ca21304c6266aa9c9a199abc7bd3d2ec6dd033d2fe67ee3d23f80f06e5"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_5.1.1.md",
+      "size_bytes": 322,
+      "sha256": "fc9f7a2f6260b00fb92919b6baf0d38aa22e4418b992b7b1a521fdd5c4fe4947"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_5.3.0.md",
+      "size_bytes": 407,
+      "sha256": "6c0e2e8a6ecbd08fae314906b997070b7e1ad3b62f2f78e75a4adb2fece73665"
+    },
+    {
+      "path": "MiraDM__CHANGELOG_ADMIN_4.4.4.md",
+      "size_bytes": 409,
+      "sha256": "4548b2e1ee003111514b160c5aa740126476e86f43636131f4cfce684c4331db"
+    },
+    {
+      "path": "MiraDM__README.md",
+      "size_bytes": 932,
+      "sha256": "f42d4168f67011cdf38cd4801ef3b75e7aea5cfd20c522a3fcd3c8a39bfdcc5b"
+    },
+    {
+      "path": "MiraDM__VERSION.txt",
+      "size_bytes": 129,
+      "sha256": "97121e5c139ce48ad31674db8b0af52cf476072748701a0c03a1b6b597b0c1f6"
+    },
+    {
+      "path": "MiraDM__admin__index.html",
+      "size_bytes": 66825,
+      "sha256": "1deb5c05dd55b071f218a6d890397d1a8af0c0b5e698dbf28ba580d4db200b13"
+    },
+    {
+      "path": "MiraDM__app.css",
+      "size_bytes": 16290,
+      "sha256": "e616cd53f911b906b693fb086081f1115352c1fea70d996a7eb4537340e09875"
+    },
+    {
+      "path": "MiraDM__app.js",
+      "size_bytes": 37009,
+      "sha256": "aff0390dc004a6fb9e23b2a81176ce39cd54bfb4c48ea1b06480b2e605660337"
+    },
+    {
+      "path": "MiraDM__assets__icon.svg",
+      "size_bytes": 597,
+      "sha256": "1e34ac2763a56474fe86629a95babf8479ab528284755c7cc13b0da5a098dac6"
+    },
+    {
+      "path": "MiraDM__assets__logo.svg",
+      "size_bytes": 492,
+      "sha256": "27c8b510c7e0749986cc5ea1b018e662f0b653eabe10b9ef7b94cfc23d1e5a31"
+    },
+    {
+      "path": "MiraDM__assets__pwa-192.png",
+      "size_bytes": 16880,
+      "sha256": "826a5a34e4afd7732194bf9f89a5aab151aec34a9a5a69c6d40bb15f1a758e05"
+    },
+    {
+      "path": "MiraDM__assets__pwa-512.png",
+      "size_bytes": 49909,
+      "sha256": "83a9878b07ac63c8a7e7c9f66e8f0780d36b3076809ec08dca51da95baab7a49"
+    },
+    {
+      "path": "MiraDM__index.html",
+      "size_bytes": 7773,
+      "sha256": "7e4f99cd87dbaace06d96c751f8e782f2440c44ac05f917db911a87b2197a684"
+    },
+    {
+      "path": "MiraDM__manifest.webmanifest",
+      "size_bytes": 709,
+      "sha256": "e1ebb3f1c55de1d0828404f9f97150036d25f84b3c2d4e0265fbdb09ea3f330e"
+    },
+    {
+      "path": "MiraDM__mf-cloud-config.js",
+      "size_bytes": 317,
+      "sha256": "85a31ca4806c91abb883d0e3dbd95b6df1e55eaf263a8d446e74d9b8eaba2708"
+    }
+  ]
+}
